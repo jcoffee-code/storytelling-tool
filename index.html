@@ -1,0 +1,2117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leadership Storytelling Toolkit</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Docebo Brand Palette */
+  --navy:#06065D;
+  --blue:#0057FF;
+  --blue-l:rgba(0,87,255,0.1);
+  --blue-m:rgba(0,87,255,0.2);
+  --cream:#E6DACB;
+  --cream2:#f0e9de;
+  --ink:#2A2923;
+  --ink2:rgba(42,41,35,0.7);
+  --ink3:rgba(42,41,35,0.45);
+  --white:#ffffff;
+  --green:#54FA77;
+  --green-l:#E3FFAB;
+  --green-m:rgba(83,250,119,0.2);
+  --purple:#7E2EE9;
+  --purple-l:#DCB7FF;
+  --purple-bg:rgba(126,46,233,0.1);
+  --pink:#FF5DD8;
+  --pink-l:rgba(255,93,216,0.1);
+  --pink-m:#B627C6;
+  --border:rgba(42,41,35,0.15);
+  --border2:rgba(42,41,35,0.08);
+  --shadow:0 2px 20px rgba(6,6,93,0.08);
+  --shadow-lg:0 8px 48px rgba(6,6,93,0.14);
+  --shadow-blue:0 4px 24px rgba(0,87,255,0.2);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;font-size:14px;line-height:1.65;}
+
+/* HEADER */
+.header{background:var(--navy);padding:56px 64px 48px;position:relative;overflow:hidden;}
+.hx{position:absolute;inset:0;background-image:radial-gradient(circle at 80% 50%, rgba(0,87,255,0.15) 0%, transparent 60%), radial-gradient(circle at 20% 80%, rgba(126,46,233,0.1) 0%, transparent 50%);}
+.harc{position:absolute;bottom:-80px;right:-60px;width:340px;height:340px;border-radius:50%;border:1px solid rgba(0,87,255,0.25);}
+.harc2{position:absolute;top:-40px;left:30%;width:200px;height:200px;border-radius:50%;border:1px solid rgba(255,255,255,0.05);}
+.hi{position:relative;z-index:1;max-width:1080px;margin:0 auto;}
+.h-eye{font-size:10px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--blue);margin-bottom:14px;display:flex;align-items:center;gap:10px;}
+.h-eye::before{content:'';width:24px;height:2px;background:var(--blue);}
+.header h1{font-family:'Playfair Display',serif;font-size:46px;line-height:1.1;color:#fff;font-weight:400;margin-bottom:14px;}
+.header h1 em{font-style:italic;color:var(--purple-l);}
+.h-sub{font-size:15px;color:rgba(255,255,255,0.55);font-weight:300;max-width:480px;line-height:1.75;}
+.h-quote{margin-top:28px;padding:18px 22px;border-left:3px solid var(--blue);background:rgba(255,255,255,0.05);border-radius:0 8px 8px 0;max-width:540px;}
+.h-quote p{font-family:'Playfair Display',serif;font-style:italic;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.7;}
+.h-quote cite{display:block;margin-top:6px;font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);font-style:normal;}
+
+/* NAV */
+.nav{background:rgba(6,6,93,0.95);backdrop-filter:blur(10px);padding:0 64px;display:flex;gap:0;overflow-x:auto;border-bottom:1px solid rgba(0,87,255,0.2);position:sticky;top:0;z-index:100;}
+.ni{padding:13px 18px;font-size:10px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.4);cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;text-decoration:none;}
+.ni:hover{color:rgba(255,255,255,0.8);border-bottom-color:var(--blue);}
+
+/* MAIN */
+.main{max-width:1080px;margin:0 auto;padding:52px 40px 100px;}
+
+/* SECTION HEADS */
+.sh{margin-bottom:26px;}
+.se{font-size:10px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--ink3);margin-bottom:8px;display:flex;align-items:center;gap:10px;}
+.se::after{content:'';flex:1;height:1px;background:var(--border);}
+.st{font-family:'Playfair Display',serif;font-size:24px;color:var(--ink);font-weight:600;}
+.sd{font-size:13px;color:var(--ink2);margin-top:6px;max-width:620px;line-height:1.7;}
+
+/* WHY STRIP */
+.why-strip{background:var(--navy);border-radius:16px;padding:32px 36px;margin-bottom:52px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;position:relative;overflow:hidden;}
+.why-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 90% 50%,rgba(0,87,255,0.2) 0%,transparent 60%);}
+.ws-item{border-left:2px solid rgba(255,255,255,0.1);padding-left:18px;position:relative;z-index:1;}
+.ws-item:first-child{border-left-color:var(--blue);}
+.ws-n{font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--blue);margin-bottom:6px;}
+.ws-s{font-family:'Playfair Display',serif;font-size:26px;color:white;font-weight:600;line-height:1.1;margin-bottom:5px;}
+.ws-l{font-size:12px;color:rgba(255,255,255,0.5);line-height:1.65;font-weight:300;}
+
+/* WIZARD */
+.wizard-wrap{background:var(--white);border:1.5px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);margin-bottom:52px;}
+.wiz-hdr{background:var(--navy);padding:26px 34px;display:flex;align-items:center;gap:16px;}
+.wiz-hdr-ico{font-size:28px;}
+.wiz-hdr h2{font-family:'Playfair Display',serif;font-size:20px;color:white;font-weight:400;}
+.wiz-hdr h2 em{font-style:italic;color:var(--purple-l);}
+.wiz-hdr p{font-size:12px;color:rgba(255,255,255,0.5);margin-top:3px;font-weight:300;}
+.wiz-body{padding:30px 34px;}
+.wiz-steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-bottom:22px;}
+.wiz-step{display:flex;flex-direction:column;gap:7px;}
+.wiz-step-lbl{font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink3);display:flex;align-items:center;gap:8px;margin-bottom:2px;}
+.wiz-step-num{width:20px;height:20px;background:var(--navy);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;}
+.wiz-step label{font-size:13px;font-weight:600;color:var(--ink);}
+.wiz-sel{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:9px;font-family:'Inter',sans-serif;font-size:13px;color:var(--ink);background:var(--cream2);outline:none;transition:border-color .2s,box-shadow .2s;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%232A2923' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px;}
+.wiz-sel:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-l);}
+.wiz-btn{width:100%;padding:14px;background:var(--blue);color:white;border:none;border-radius:10px;font-family:'Inter',sans-serif;font-size:14px;font-weight:700;cursor:pointer;letter-spacing:0.04em;transition:background .2s,transform .15s,box-shadow .2s;}
+.wiz-btn:hover{background:var(--navy);transform:translateY(-1px);box-shadow:var(--shadow-blue);}
+.rec-panel{display:none;margin-top:28px;border-top:1.5px solid var(--border2);padding-top:28px;}
+.rec-panel.visible{display:block;}
+.rec-hdr{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+.rec-ico{width:36px;height:36px;background:var(--green-l);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.rec-hdr h3{font-family:'Playfair Display',serif;font-size:17px;color:var(--ink);}
+.rec-hdr p{font-size:12px;color:var(--ink3);margin-top:2px;}
+.rec-insight{font-size:13px;color:var(--ink2);line-height:1.7;margin-bottom:18px;padding:14px 16px;background:var(--cream2);border-radius:9px;border-left:3px solid var(--blue);}
+.rec-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;}
+.rec-card{border-radius:12px;padding:18px;border:1.5px solid var(--border);background:var(--cream2);cursor:pointer;transition:all .2s;}
+.rec-card:hover{border-color:var(--blue);background:var(--blue-l);}
+.rec-card.primary{border-color:var(--green);background:var(--green-l);}
+.rec-badge{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:3px 10px;border-radius:100px;display:inline-block;margin-bottom:7px;}
+.rec-card.primary .rec-badge{background:var(--navy);color:var(--green);}
+.rec-card:not(.primary) .rec-badge{background:var(--border2);color:var(--ink3);}
+.rec-fw-name{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:var(--ink);margin-bottom:5px;}
+.rec-why{font-size:12px;color:var(--ink2);line-height:1.65;}
+.rec-load-btn{display:block;width:100%;padding:10px;background:var(--blue);color:white;border:none;border-radius:8px;font-family:'Inter',sans-serif;font-size:12px;font-weight:700;cursor:pointer;letter-spacing:0.04em;transition:background .2s;text-align:center;margin-top:10px;}
+.rec-load-btn:hover{background:var(--navy);}
+.rec-alt-btn{background:var(--navy);}
+.rec-aud{background:rgba(6,6,93,0.06);border:1px solid rgba(6,6,93,0.12);border-radius:10px;padding:16px 18px;}
+.rec-aud h4{font-size:11px;font-weight:700;color:var(--navy);margin-bottom:7px;letter-spacing:0.05em;text-transform:uppercase;}
+.rec-aud p{font-size:12px;color:var(--ink2);line-height:1.65;margin-bottom:5px;}
+.rec-aud ul{font-size:12px;color:var(--ink2);line-height:1.7;padding-left:16px;}
+
+/* RECIPES */
+.recipe-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:52px;}
+.recipe-card{border-radius:14px;padding:22px 18px;border:1.5px solid var(--border);background:var(--white);cursor:pointer;transition:all .2s;position:relative;overflow:hidden;}
+.recipe-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;}
+.rc-values::before{background:linear-gradient(90deg,var(--blue),var(--purple));}
+.rc-strategy::before{background:linear-gradient(90deg,var(--navy),var(--blue));}
+.rc-pulse::before{background:linear-gradient(90deg,#00b894,#00cec9);}
+.rc-program::before{background:linear-gradient(90deg,var(--purple),var(--pink-m));}
+.rc-okr::before{background:linear-gradient(90deg,var(--blue),#00b4d8);}
+.rc-wins::before{background:linear-gradient(90deg,#f39c12,var(--pink));}
+.rc-custom::before{background:linear-gradient(90deg,var(--ink2),var(--ink3));}
+.recipe-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+.rc-values.active{border-color:var(--blue);background:var(--blue-l);}
+.rc-strategy.active{border-color:var(--navy);background:rgba(6,6,93,0.06);}
+.rc-pulse.active{border-color:#00b894;background:rgba(0,184,148,0.08);}
+.rc-program.active{border-color:var(--purple);background:var(--purple-bg);}
+.rc-okr.active{border-color:var(--blue);background:var(--blue-l);}
+.rc-wins.active{border-color:#f39c12;background:rgba(243,156,18,0.08);}
+.rc-custom.active{border-color:var(--ink2);background:var(--cream2);}
+.r-icon{font-size:24px;margin-bottom:9px;display:block;}
+.r-name{font-family:'Playfair Display',serif;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:4px;line-height:1.3;}
+.r-desc{font-size:11px;color:var(--ink2);line-height:1.6;margin-bottom:9px;}
+.r-fw{font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink3);}
+
+/* CANVAS */
+.canvas-wrap{background:var(--navy);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);margin-bottom:24px;}
+.cv-hdr{padding:24px 32px 20px;border-bottom:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.cv-title{font-family:'Playfair Display',serif;font-size:20px;color:white;font-weight:400;}
+.cv-title em{font-style:italic;color:var(--purple-l);}
+.cv-badge{padding:5px 14px;border-radius:100px;font-size:11px;font-weight:600;letter-spacing:0.05em;background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.65);border:1px solid rgba(255,255,255,0.12);}
+.cv-fw-sel{padding:7px 14px;border-radius:7px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);font-family:'Inter',sans-serif;font-size:12px;font-weight:600;color:white;cursor:pointer;outline:none;appearance:none;transition:background .2s;}
+.cv-fw-sel:hover{background:rgba(255,255,255,0.13);}
+.cv-fw-sel option{background:var(--navy);}
+.cv-meta{padding:16px 32px;border-bottom:1px solid rgba(255,255,255,0.06);display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;}
+.cv-mf{display:flex;flex-direction:column;gap:4px;}
+.cv-mf label{font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.3);}
+.cv-mf input{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:8px 11px;font-family:'Inter',sans-serif;font-size:13px;color:white;outline:none;transition:border-color .2s;}
+.cv-mf input:focus{border-color:var(--blue);}
+.cv-mf input::placeholder{color:rgba(255,255,255,0.2);font-style:italic;}
+.ll-row{padding:12px 32px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.ll-row label{font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.3);display:block;margin-bottom:5px;}
+.ll-row input{width:100%;background:rgba(0,87,255,0.1);border:1px solid rgba(0,87,255,0.3);border-radius:6px;padding:9px 13px;font-family:'Playfair Display',serif;font-style:italic;font-size:14px;color:var(--purple-l);outline:none;transition:border-color .2s;}
+.ll-row input:focus{border-color:var(--blue);}
+.ll-row input::placeholder{color:rgba(220,183,255,0.4);}
+
+/* AUDIENCE INTELLIGENCE PANEL — fixed contrast */
+.ai-panel{margin:14px 32px 0;padding:16px 18px;border-radius:10px;display:none;border:1px solid;}
+.ai-panel.visible{display:block;}
+.ai-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+.ai-col h4{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:7px;color:white;}
+.ai-col p,.ai-col ul{font-size:11px;line-height:1.65;color:rgba(255,255,255,0.82);}
+.ai-col ul{padding-left:14px;}
+
+/* CANVAS BODY */
+.cv-body{padding:24px 32px 28px;}
+.cv-fw-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.25);margin-bottom:16px;}
+.cv-steps{display:flex;flex-direction:column;gap:16px;}
+.cv-step{display:grid;grid-template-columns:160px 1fr;gap:16px;align-items:start;}
+.cs-l{display:flex;flex-direction:column;gap:5px;padding-top:3px;}
+.cs-badge-row{display:flex;align-items:center;gap:7px;}
+.cs-badge{padding:5px 11px;border-radius:6px;font-size:11px;font-weight:700;letter-spacing:0.04em;display:inline-block;}
+.cs-dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,0.15);flex-shrink:0;transition:background .3s;}
+.cs-dot.filled{background:var(--green);}
+.cs-tip{font-size:11px;color:rgba(255,255,255,0.28);line-height:1.55;font-style:italic;}
+.cs-wc{font-size:10px;color:rgba(255,255,255,0.22);font-weight:600;letter-spacing:0.05em;}
+.cs-r{display:flex;flex-direction:column;gap:4px;}
+.cs-ta{width:100%;min-height:85px;padding:11px 13px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:8px;font-family:'Inter',sans-serif;font-size:13px;color:rgba(255,255,255,0.85);resize:vertical;outline:none;transition:all .2s;line-height:1.65;}
+.cs-ta:focus{background:rgba(255,255,255,0.07);border-color:rgba(0,87,255,0.5);}
+.cs-ta::placeholder{color:rgba(255,255,255,0.16);font-style:italic;}
+.cv-div{height:1px;background:rgba(255,255,255,0.05);margin:2px 0;}
+
+/* TENSION CHECK */
+.tension-check{margin:0 32px 20px;padding:12px 16px;border-radius:9px;background:rgba(255,93,216,0.1);border:1px solid rgba(255,93,216,0.25);display:none;align-items:center;gap:12px;}
+.tension-check.visible{display:flex;}
+.tc-ico{font-size:18px;flex-shrink:0;}
+.tc-msg{font-size:12px;color:rgba(255,255,255,0.8);line-height:1.55;}
+.tc-msg strong{color:var(--pink);display:block;margin-bottom:2px;}
+
+/* STORY PREVIEW */
+.preview-wrap{background:var(--white);border:1.5px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:52px;box-shadow:var(--shadow);}
+.pv-hdr{background:var(--cream2);padding:20px 28px;border-bottom:1.5px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.pv-hdr h3{font-family:'Playfair Display',serif;font-size:19px;color:var(--ink);font-weight:600;}
+.pv-hdr p{font-size:12px;color:var(--ink3);margin-top:2px;}
+.pv-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.pv-btn{padding:9px 18px;border-radius:8px;font-family:'Inter',sans-serif;font-size:12px;font-weight:700;cursor:pointer;border:none;transition:all .2s;letter-spacing:0.04em;}
+.pv-btn-gen{background:var(--blue);color:white;}
+.pv-btn-gen:hover{background:var(--navy);box-shadow:var(--shadow-blue);}
+.pv-btn-copy{background:var(--navy);color:white;}
+.pv-btn-copy:hover{background:var(--blue);}
+.pv-btn-print{background:var(--cream2);color:var(--ink);border:1.5px solid var(--border);}
+.pv-btn-print:hover{background:var(--cream);border-color:var(--navy);}
+.pv-content{padding:28px 32px;min-height:120px;}
+.pv-empty{text-align:center;padding:40px 20px;color:var(--ink3);font-size:13px;font-style:italic;}
+.pv-story{display:flex;flex-direction:column;gap:20px;}
+.pv-meta-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;padding:16px 18px;background:var(--cream2);border-radius:10px;border:1px solid var(--border2);}
+.pv-meta-f{display:flex;flex-direction:column;gap:3px;}
+.pv-meta-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink3);}
+.pv-meta-val{font-size:13px;font-weight:600;color:var(--ink);}
+.pv-logline{padding:14px 18px;background:rgba(0,87,255,0.06);border:1px solid rgba(0,87,255,0.15);border-radius:8px;border-left:3px solid var(--blue);}
+.pv-logline-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:5px;}
+.pv-logline-txt{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--ink);line-height:1.6;}
+.pv-sections{display:flex;flex-direction:column;gap:14px;}
+.pv-section{border:1px solid var(--border);border-radius:9px;overflow:hidden;}
+.pv-sec-hdr{padding:10px 16px;display:flex;align-items:center;gap:10px;}
+.pv-sec-badge{font-size:10px;font-weight:700;letter-spacing:0.06em;padding:3px 10px;border-radius:100px;}
+.pv-sec-body{padding:12px 16px;font-size:13px;color:var(--ink2);line-height:1.75;white-space:pre-wrap;border-top:1px solid var(--border2);background:var(--white);}
+.pv-stats{display:flex;gap:16px;padding:14px 18px;background:var(--cream2);border-radius:10px;border:1px solid var(--border2);flex-wrap:wrap;}
+.pv-stat{display:flex;flex-direction:column;gap:2px;}
+.pv-stat-val{font-size:18px;font-weight:700;color:var(--navy);font-family:'Playfair Display',serif;}
+.pv-stat-lbl{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink3);}
+.copy-success{display:none;padding:8px 16px;background:var(--green-l);border:1px solid var(--green);border-radius:7px;font-size:12px;font-weight:700;color:var(--ink);}
+.copy-success.visible{display:block;}
+
+/* ANATOMY */
+.anat-flow{display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative;margin-bottom:52px;}
+.anat-flow::before{content:'';position:absolute;top:30px;left:5%;right:5%;height:2px;background:linear-gradient(to right,var(--blue),var(--purple),var(--pink));z-index:0;}
+.an-item{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;z-index:1;padding:0 6px;}
+.an-dot{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:12px;border:3px solid var(--cream);box-shadow:0 2px 10px rgba(6,6,93,0.1);}
+.ad1{background:var(--blue-l);} .ad2{background:rgba(126,46,233,0.08);} .ad3{background:rgba(255,93,216,0.1);} .ad4{background:rgba(243,156,18,0.1);} .ad5{background:var(--green-l);} .ad6{background:rgba(6,6,93,0.08);}
+.an-name{font-size:12px;font-weight:700;color:var(--ink);margin-bottom:3px;}
+.an-time{font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink3);margin-bottom:5px;}
+.an-desc{font-size:11px;color:var(--ink2);line-height:1.5;}
+.an-key{margin-top:6px;font-size:10px;font-style:italic;color:var(--blue);}
+
+/* FRAMEWORKS */
+.fw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:52px;}
+.fw-card{border-radius:12px;padding:18px;border:1.5px solid var(--border);background:var(--white);cursor:pointer;transition:all .2s;position:relative;overflow:hidden;}
+.fw-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;}
+.fw-hero::before{background:linear-gradient(90deg,var(--blue),var(--purple));}
+.fw-abt::before{background:linear-gradient(90deg,var(--pink-m),var(--pink));}
+.fw-star::before{background:linear-gradient(90deg,var(--navy),var(--blue));}
+.fw-why::before{background:linear-gradient(90deg,#00b894,#00cec9);}
+.fw-scqa::before{background:linear-gradient(90deg,var(--purple),#4c1d95);}
+.fw-bab::before{background:linear-gradient(90deg,var(--blue),#00b4d8);}
+.fw-mountain::before{background:linear-gradient(90deg,#f39c12,#e67e22);}
+.fw-pixar::before{background:linear-gradient(90deg,var(--pink),var(--pink-m));}
+.fw-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+.fw-icon{font-size:24px;margin-bottom:8px;display:block;}
+.fw-name{font-family:'Playfair Display',serif;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:3px;}
+.fw-origin{font-size:10px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--ink3);margin-bottom:7px;}
+.fw-desc{font-size:11px;color:var(--ink2);line-height:1.6;margin-bottom:8px;}
+.fw-steps{display:flex;flex-wrap:wrap;gap:4px;}
+.fw-step{font-size:10px;padding:2px 7px;border-radius:100px;font-weight:700;background:var(--cream2);color:var(--ink2);}
+.fw-use-btn{display:block;width:100%;margin-top:10px;padding:8px;background:var(--navy);color:white;border:none;border-radius:7px;font-family:'Inter',sans-serif;font-size:11px;font-weight:700;cursor:pointer;letter-spacing:0.04em;transition:background .15s;}
+.fw-use-btn:hover{background:var(--blue);}
+
+/* TOPICS */
+.topic-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;}
+.tf{padding:6px 14px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;border:1.5px solid var(--border);background:var(--white);cursor:pointer;transition:all .2s;color:var(--ink2);}
+.tf:hover{border-color:var(--blue);color:var(--blue);}
+.tf.active{background:var(--navy);color:white;border-color:var(--navy);}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:52px;}
+.topic-card{padding:13px 15px;border-radius:9px;background:var(--white);border:1.5px solid var(--border);cursor:pointer;transition:all .2s;display:flex;gap:10px;align-items:flex-start;}
+.topic-card:hover{border-color:var(--blue);background:var(--blue-l);transform:translateY(-1px);}
+.topic-card.used{border-color:var(--navy);background:rgba(6,6,93,0.06);}
+.td{width:7px;height:7px;border-radius:50%;flex-shrink:0;margin-top:5px;}
+.tc0 .td{background:var(--blue);} .tc1 .td{background:var(--pink-m);} .tc2 .td{background:#00b894;} .tc3 .td{background:var(--purple);} .tc4 .td{background:var(--pink);}
+.tt{font-size:12px;color:var(--ink2);line-height:1.55;}
+.topic-card.used .tt{color:var(--navy);font-weight:600;}
+
+/* PRINCIPLES */
+.prin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:52px;}
+.pc{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:22px 20px;transition:box-shadow .2s;position:relative;overflow:hidden;}
+.pc::after{content:attr(data-n);position:absolute;top:-8px;right:14px;font-family:'Playfair Display',serif;font-size:72px;font-weight:700;color:rgba(6,6,93,0.04);line-height:1;}
+.pc:hover{box-shadow:var(--shadow);}
+.pc-ico{font-size:22px;margin-bottom:10px;display:block;}
+.pc-t{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:var(--ink);margin-bottom:7px;line-height:1.3;}
+.pc-b{font-size:12px;color:var(--ink2);line-height:1.7;}
+.pc-q{margin-top:10px;padding:9px 11px;background:var(--cream2);border-radius:5px;font-size:11px;font-style:italic;color:var(--ink3);border-left:2px solid var(--blue);line-height:1.55;}
+
+/* DELIVERY */
+.del-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:52px;}
+.del-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:22px;}
+.del-card h3{font-family:'Playfair Display',serif;font-size:16px;font-weight:600;color:var(--ink);margin-bottom:14px;}
+.di{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;background:var(--cream2);border-radius:7px;margin-bottom:8px;}
+.di-ico{font-size:15px;flex-shrink:0;margin-top:1px;}
+.di-t{font-size:12px;color:var(--ink2);line-height:1.6;}
+.di-t strong{color:var(--ink);font-weight:700;display:block;margin-bottom:2px;}
+.timing-g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px;}
+.tc-card{background:var(--cream2);border-radius:8px;padding:11px;text-align:center;border:1px solid var(--border);}
+.tc-d{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--navy);}
+.tc-l{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink3);margin-top:2px;}
+.tc-u{font-size:11px;color:var(--ink2);margin-top:3px;line-height:1.4;}
+
+/* PREFLIGHT */
+.pf-intro{font-size:13px;color:var(--ink2);margin-bottom:18px;max-width:600px;line-height:1.7;}
+.pf-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;}
+.pf-item{background:var(--white);border:1.5px solid var(--border);border-radius:9px;padding:12px 14px;display:flex;gap:11px;align-items:flex-start;cursor:pointer;transition:all .2s;user-select:none;}
+.pf-item:hover{border-color:var(--blue);}
+.pf-item.checked{background:var(--green-l);border-color:var(--navy);}
+.pf-cb{width:19px;height:19px;border-radius:5px;border:2px solid var(--border);flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:all .2s;margin-top:2px;}
+.pf-item.checked .pf-cb{background:var(--navy);border-color:var(--navy);}
+.pf-ck{font-size:11px;color:var(--green);display:none;}
+.pf-item.checked .pf-ck{display:block;}
+.pf-tx{font-size:12px;color:var(--ink2);line-height:1.55;}
+.pf-item.checked .pf-tx{color:var(--navy);}
+.pf-result{padding:16px 22px;border-radius:10px;background:var(--cream2);border:1.5px solid var(--border);font-size:13px;color:var(--ink2);text-align:center;min-height:54px;display:flex;align-items:center;justify-content:center;transition:all .3s;margin-bottom:52px;}
+.pf-result.ready{background:var(--green-l);border-color:var(--navy);color:var(--navy);font-weight:700;}
+.pf-result.partial{background:var(--blue-l);border-color:var(--blue);color:var(--blue);font-weight:600;}
+
+/* BANK */
+.bank-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:52px;}
+.bank-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;min-height:175px;}
+.bn{font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink3);}
+.bt{width:100%;background:var(--cream2);border:1px solid var(--border);border-radius:5px;padding:7px 9px;font-family:'Playfair Display',serif;font-size:14px;font-weight:600;color:var(--ink);outline:none;transition:border-color .2s;}
+.bt:focus{border-color:var(--blue);}
+.bt::placeholder{color:var(--ink3);font-style:italic;font-weight:400;font-size:13px;}
+.bn-ta{width:100%;flex:1;background:transparent;border:none;resize:none;font-family:'Inter',sans-serif;font-size:12px;color:var(--ink2);outline:none;line-height:1.65;}
+.bn-ta::placeholder{color:var(--ink3);font-style:italic;}
+.bn-tag{font-size:10px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:3px 9px;border-radius:100px;background:var(--cream2);color:var(--ink3);display:inline-block;cursor:pointer;border:1px solid var(--border);transition:all .2s;}
+.bn-tag:hover{background:var(--blue-l);border-color:var(--blue);color:var(--blue);}
+
+/* ACTION BAR */
+.action-bar{display:flex;gap:12px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;}
+.btn{padding:12px 28px;border-radius:9px;font-family:'Inter',sans-serif;font-size:13px;font-weight:700;cursor:pointer;border:none;transition:all .2s;letter-spacing:0.04em;}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow);}
+.btn-blue{background:var(--blue);color:white;} .btn-blue:hover{background:var(--navy);}
+.btn-out{background:var(--white);color:var(--ink);border:1.5px solid var(--border);}
+
+.footer{text-align:center;font-size:11px;color:var(--ink3);padding-bottom:20px;opacity:0.55;}
+
+/* MODE TOGGLE */
+.mode-bar{background:var(--navy);padding:0 64px;border-bottom:1px solid rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0;}
+.mode-bar-label{font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.3);padding:14px 0;flex-shrink:0;}
+.mode-btns{display:flex;gap:0;}
+.mode-btn{padding:14px 22px;font-family:'Inter',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;border:none;background:none;color:rgba(255,255,255,0.35);border-bottom:2px solid transparent;transition:all .2s;}
+.mode-btn:hover{color:rgba(255,255,255,0.7);}
+.mode-btn.active{color:white;border-bottom-color:var(--green);}
+.mode-section{transition:opacity .25s;}
+.mode-section.hidden{display:none;}
+
+/* PRACTICE STUDIO */
+.ps-wrap{background:var(--white);border:1.5px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);margin-bottom:52px;}
+.ps-hdr{background:var(--navy);padding:26px 34px;position:relative;overflow:hidden;}
+.ps-hdr::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 40%,rgba(83,250,119,0.12) 0%,transparent 55%);}
+.ps-hdr-inner{position:relative;z-index:1;display:flex;align-items:flex-start;gap:16px;}
+.ps-hdr-ico{font-size:32px;flex-shrink:0;margin-top:2px;}
+.ps-hdr h2{font-family:'Playfair Display',serif;font-size:20px;color:white;font-weight:400;margin-bottom:4px;}
+.ps-hdr h2 em{font-style:italic;color:var(--green-l);}
+.ps-hdr p{font-size:12px;color:rgba(255,255,255,0.5);font-weight:300;line-height:1.65;max-width:560px;}
+.ps-body{padding:28px 34px;}
+.ps-config{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:22px;}
+.ps-config-card{background:var(--cream2);border-radius:10px;padding:16px;border:1px solid var(--border2);}
+.ps-config-card h4{font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink3);margin-bottom:10px;}
+.ps-timer-btns{display:flex;gap:6px;}
+.ps-tbn{padding:7px 14px;border-radius:7px;font-family:'Inter',sans-serif;font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid var(--border);background:var(--white);color:var(--ink2);transition:all .2s;}
+.ps-tbn:hover{border-color:var(--blue);color:var(--blue);}
+.ps-tbn.active{background:var(--navy);color:white;border-color:var(--navy);}
+.ps-streak{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.ps-streak-num{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--navy);line-height:1;}
+.ps-streak-detail{display:flex;flex-direction:column;gap:2px;}
+.ps-streak-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink3);}
+.ps-streak-sub{font-size:11px;color:var(--ink2);}
+.ps-streak-dots{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap;}
+.ps-sdot{width:14px;height:14px;border-radius:50%;background:var(--border);transition:background .3s;}
+.ps-sdot.done{background:var(--green);}
+.ps-prompt-area{background:var(--cream2);border-radius:12px;padding:20px 22px;margin-bottom:18px;border:1px solid var(--border2);position:relative;}
+.ps-prompt-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:8px;}
+.ps-prompt-lbl{font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink3);}
+.ps-shuffle{padding:6px 16px;background:var(--navy);color:white;border:none;border-radius:7px;font-family:'Inter',sans-serif;font-size:11px;font-weight:700;cursor:pointer;transition:background .15s;letter-spacing:0.04em;}
+.ps-shuffle:hover{background:var(--blue);}
+.ps-prompt-cat{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:3px 10px;border-radius:100px;display:inline-block;margin-bottom:8px;}
+.ps-prompt-txt{font-family:'Playfair Display',serif;font-size:17px;font-style:italic;color:var(--ink);line-height:1.5;}
+.ps-controls{display:flex;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap;}
+.ps-start-btn{padding:13px 28px;background:var(--blue);color:white;border:none;border-radius:10px;font-family:'Inter',sans-serif;font-size:13px;font-weight:700;cursor:pointer;letter-spacing:0.04em;transition:all .2s;}
+.ps-start-btn:hover{background:var(--navy);box-shadow:var(--shadow-blue);}
+.ps-start-btn:disabled{background:var(--border);cursor:default;box-shadow:none;}
+.ps-timer-display{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--navy);min-width:70px;}
+.ps-timer-display.urgent{color:#e74c3c;animation:pulse 1s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.5;}}
+.ps-timer-bar{height:4px;background:var(--border2);border-radius:2px;overflow:hidden;flex:1;min-width:120px;}
+.ps-timer-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:2px;transition:width .5s linear;width:100%;}
+.ps-write-area{position:relative;}
+.ps-write-ta{width:100%;min-height:180px;padding:14px 16px;background:rgba(6,6,93,0.03);border:1.5px solid var(--border);border-radius:10px;font-family:'Inter',sans-serif;font-size:13px;color:var(--ink);resize:vertical;outline:none;transition:all .2s;line-height:1.7;}
+.ps-write-ta:focus{border-color:var(--blue);background:white;}
+.ps-write-ta:disabled{background:var(--cream2);color:var(--ink2);}
+.ps-write-wc{font-size:11px;color:var(--ink3);margin-top:6px;text-align:right;font-weight:500;}
+.ps-score-section{display:none;margin-top:22px;padding:22px;background:var(--cream2);border-radius:12px;border:1px solid var(--border2);}
+.ps-score-section.visible{display:block;}
+.ps-score-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;flex-wrap:wrap;gap:10px;}
+.ps-score-hdr h3{font-family:'Playfair Display',serif;font-size:17px;color:var(--ink);font-weight:600;}
+.ps-score-hdr p{font-size:12px;color:var(--ink3);}
+.ps-sliders{display:flex;flex-direction:column;gap:14px;margin-bottom:18px;}
+.ps-slider-row{display:grid;grid-template-columns:140px 1fr 36px;gap:12px;align-items:center;}
+.ps-slider-lbl{font-size:12px;font-weight:600;color:var(--ink);}
+.ps-slider-sub{font-size:10px;color:var(--ink3);margin-top:1px;}
+input[type=range].ps-range{width:100%;accent-color:var(--blue);cursor:pointer;height:6px;}
+.ps-slider-val{font-size:14px;font-weight:700;color:var(--navy);text-align:center;font-family:'Playfair Display',serif;}
+.ps-score-btns{display:flex;gap:10px;flex-wrap:wrap;}
+.ps-submit-score{padding:11px 24px;background:var(--blue);color:white;border:none;border-radius:9px;font-family:'Inter',sans-serif;font-size:13px;font-weight:700;cursor:pointer;transition:all .2s;}
+.ps-submit-score:hover{background:var(--navy);}
+.ps-get-ai{padding:11px 24px;background:var(--navy);color:white;border:none;border-radius:9px;font-family:'Inter',sans-serif;font-size:13px;font-weight:700;cursor:pointer;transition:all .2s;}
+.ps-get-ai:hover{background:var(--blue);}
+.ps-result-panel{display:none;margin-top:18px;padding:18px;background:white;border-radius:10px;border:1.5px solid var(--border);}
+.ps-result-panel.visible{display:block;}
+.ps-score-total{display:flex;align-items:center;gap:14px;margin-bottom:14px;}
+.ps-score-ring{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:18px;font-weight:700;flex-shrink:0;border:3px solid;}
+.ps-score-msg{font-size:13px;color:var(--ink2);line-height:1.65;}
+.ps-score-msg strong{display:block;font-size:14px;color:var(--ink);margin-bottom:3px;}
+.ps-insights{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.ps-insight-card{padding:11px 13px;border-radius:8px;border:1px solid var(--border2);}
+.ps-insight-card h5{font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px;}
+.ps-insight-card p{font-size:11px;color:var(--ink2);line-height:1.6;}
+.ps-ai-prompt-wrap{margin-top:14px;display:none;}
+.ps-ai-prompt-wrap.visible{display:block;}
+.ps-ai-prompt-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:7px;display:flex;align-items:center;justify-content:space-between;}
+.ps-ai-copy-btn{padding:4px 12px;background:var(--blue);color:white;border:none;border-radius:6px;font-size:11px;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;}
+.ps-ai-copy-btn:hover{background:var(--navy);}
+.ps-ai-ta{width:100%;height:160px;padding:11px 13px;font-family:'Inter',sans-serif;font-size:11px;color:var(--ink);background:var(--cream2);border:1.5px solid var(--border);border-radius:8px;resize:vertical;outline:none;line-height:1.65;}
+.ps-next-btn{margin-top:14px;padding:10px 22px;background:var(--green-l);color:var(--navy);border:1.5px solid var(--navy);border-radius:8px;font-family:'Inter',sans-serif;font-size:12px;font-weight:700;cursor:pointer;transition:all .2s;}
+.ps-next-btn:hover{background:var(--green);box-shadow:var(--shadow);}
+
+/* AI STORY COACH */
+.coach-wrap{background:var(--white);border:1.5px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);margin-bottom:52px;}
+.coach-hdr{background:var(--navy);padding:26px 34px;position:relative;overflow:hidden;}
+.coach-hdr::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 90% 50%,rgba(126,46,233,0.25) 0%,transparent 60%);}
+.coach-hdr-inner{position:relative;z-index:1;display:flex;align-items:flex-start;gap:16px;}
+.coach-hdr-ico{font-size:32px;flex-shrink:0;margin-top:2px;}
+.coach-hdr h2{font-family:'Playfair Display',serif;font-size:20px;color:white;font-weight:400;margin-bottom:4px;}
+.coach-hdr h2 em{font-style:italic;color:var(--purple-l);}
+.coach-hdr p{font-size:12px;color:rgba(255,255,255,0.5);font-weight:300;line-height:1.65;max-width:560px;}
+.coach-body{padding:28px 34px;}
+.coach-how{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:26px;}
+.coach-step{background:var(--cream2);border-radius:10px;padding:14px 16px;border:1px solid var(--border2);position:relative;}
+.coach-step-num{width:22px;height:22px;background:var(--navy);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;margin-bottom:8px;}
+.coach-step h4{font-size:12px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.coach-step p{font-size:11px;color:var(--ink2);line-height:1.6;}
+.coach-gen-btn{width:100%;padding:14px;background:var(--blue);color:white;border:none;border-radius:10px;font-family:'Inter',sans-serif;font-size:14px;font-weight:700;cursor:pointer;letter-spacing:0.04em;transition:all .2s;margin-bottom:22px;}
+.coach-gen-btn:hover{background:var(--navy);box-shadow:var(--shadow-blue);transform:translateY(-1px);}
+.coach-output{display:none;}
+.coach-output.visible{display:block;}
+.coach-tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;}
+.coach-tab{padding:8px 18px;border-radius:100px;font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid var(--border);background:var(--white);color:var(--ink2);transition:all .2s;letter-spacing:0.03em;}
+.coach-tab:hover{border-color:var(--blue);color:var(--blue);}
+.coach-tab.active{background:var(--navy);color:white;border-color:var(--navy);}
+.coach-panel{display:none;}
+.coach-panel.active{display:block;}
+.coach-insight{padding:14px 16px;background:rgba(126,46,233,0.07);border:1px solid rgba(126,46,233,0.2);border-radius:9px;margin-bottom:14px;}
+.coach-insight-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--purple);margin-bottom:5px;}
+.coach-insight-txt{font-size:13px;color:var(--ink2);line-height:1.7;}
+.coach-prompt-wrap{position:relative;}
+.coach-prompt-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:8px;display:flex;align-items:center;justify-content:space-between;}
+.coach-copy-btn{padding:5px 14px;background:var(--blue);color:white;border:none;border-radius:6px;font-family:'Inter',sans-serif;font-size:11px;font-weight:700;cursor:pointer;transition:background .15s;letter-spacing:0.04em;}
+.coach-copy-btn:hover{background:var(--navy);}
+.coach-copy-btn.copied{background:#00b894;}
+.coach-ta{width:100%;min-height:280px;padding:14px 16px;font-family:'Inter',sans-serif;font-size:12px;color:var(--ink);background:var(--cream2);border:1.5px solid var(--border);border-radius:9px;resize:vertical;outline:none;line-height:1.75;}
+.coach-ta:focus{border-color:var(--blue);}
+.coach-tips{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.coach-tip{background:var(--cream2);border-radius:8px;padding:12px 14px;border:1px solid var(--border2);}
+.coach-tip h5{font-size:11px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.coach-tip p{font-size:11px;color:var(--ink2);line-height:1.6;}
+.coach-empty{text-align:center;padding:32px 20px;color:var(--ink3);font-size:13px;font-style:italic;}
+
+/* PRINT — only preview section */
+@media print{
+  body > *:not(.print-preview-wrap){display:none!important;}
+  .print-preview-wrap{display:block!important;}
+  .pv-btn-print,.pv-btn-copy,.pv-btn-gen,.pv-actions{display:none!important;}
+  body{background:white;font-size:12px;}
+}
+.print-preview-wrap{display:contents;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
+.main>*{animation:fadeUp .4s ease both;}
+.main>*:nth-child(1){animation-delay:.04s}.main>*:nth-child(2){animation-delay:.08s}.main>*:nth-child(3){animation-delay:.12s}
+.main>*:nth-child(4){animation-delay:.16s}.main>*:nth-child(5){animation-delay:.20s}.main>*:nth-child(6){animation-delay:.24s}
+.main>*:nth-child(7){animation-delay:.28s}.main>*:nth-child(8){animation-delay:.32s}.main>*:nth-child(9){animation-delay:.36s}
+.main>*:nth-child(10){animation-delay:.40s}.main>*:nth-child(11){animation-delay:.44s}.main>*:nth-child(12){animation-delay:.48s}
+
+@media(max-width:768px){
+  .header{padding:36px 24px 32px;}.header h1{font-size:32px;}.main{padding:32px 20px 60px;}
+  .nav{padding:0 20px;}
+  .why-strip,.rec-cards,.pv-meta-row,.cv-meta,.ai-grid,.anat-flow,.wiz-steps{grid-template-columns:1fr;}
+  .recipe-grid,.fw-grid,.prin-grid,.del-grid,.pf-grid,.bank-grid{grid-template-columns:1fr 1fr;}
+  .cv-step,.topic-grid{grid-template-columns:1fr;}
+  .anat-flow::before{display:none;}
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="hx"></div><div class="harc"></div><div class="harc2"></div>
+  <div class="hi">
+    <div class="h-eye">Leadership Development Series</div>
+    <h1>The Art of the<br><em>Leadership Story</em></h1>
+    <p class="h-sub">A guided toolkit for crafting stories that move people — in pitches, presentations, and everyday leadership moments.</p>
+    <div class="h-quote">
+      <p>"The most powerful person in the world is the storyteller. The storyteller sets the vision, values, and agenda of an entire generation that is to come."</p>
+      <cite>— Steve Jobs</cite>
+    </div>
+  </div>
+</div>
+
+<div class="mode-bar">
+  <span class="mode-bar-label">Mode</span>
+  <div class="mode-btns">
+    <button class="mode-btn active" id="modeBtnBuild" onclick="setMode('build')">🛠 Build a Story</button>
+    <button class="mode-btn" id="modeBtnLearn" onclick="setMode('learn')">📚 Learn the Craft</button>
+    <button class="mode-btn" id="modeBtnPractice" onclick="setMode('practice')">✏️ Practice Daily</button>
+  </div>
+</div>
+<div class="nav" id="mainNav">
+  <a class="ni mode-nav-build" href="#wizard">Story Builder</a>
+  <a class="ni mode-nav-build" href="#recipes">Story Recipes</a>
+  <a class="ni mode-nav-build" href="#canvas">Story Canvas</a>
+  <a class="ni mode-nav-build" href="#preview">Story Preview</a>
+  <a class="ni mode-nav-build" href="#coach">AI Story Coach</a>
+  <a class="ni mode-nav-learn" href="#anatomy" style="display:none">Anatomy</a>
+  <a class="ni mode-nav-learn" href="#frameworks" style="display:none">Frameworks</a>
+  <a class="ni mode-nav-learn" href="#principles" style="display:none">Principles</a>
+  <a class="ni mode-nav-learn" href="#delivery" style="display:none">Delivery</a>
+  <a class="ni mode-nav-learn" href="#preflight" style="display:none">Pre-Flight</a>
+  <a class="ni mode-nav-practice" href="#practice" style="display:none">Practice Studio</a>
+  <a class="ni" href="#bank">Story Bank</a>
+</div>
+
+<div class="main">
+
+<!-- WHY -->
+<div class="why-strip">
+  <div class="ws-item"><div class="ws-n">The Case for Story</div><div class="ws-s">22×</div><div class="ws-l">More memorable than facts alone. Stanford research shows stories are retained 22 times more effectively than data points in isolation.</div></div>
+  <div class="ws-item"><div class="ws-n">The Science</div><div class="ws-s">Neural Coupling</div><div class="ws-l">Stories synchronize the brain activity of speaker and listener simultaneously. Data activates logic centers only.</div></div>
+  <div class="ws-item"><div class="ws-n">The Leadership Edge</div><div class="ws-s">Trust First</div><div class="ws-l">Leaders who tell personal stories are rated significantly higher in credibility — before any data is presented. Vulnerability is a leadership asset.</div></div>
+</div>
+
+<!-- WIZARD -->
+<div id="wizard" class="mode-section mode-build">
+  <div class="sh">
+    <div class="se">Start Here</div>
+    <div class="st">Story Builder</div>
+    <div class="sd">Answer three questions and get a framework recommendation built for your exact situation and audience, with tailored guidance pre-loaded into your canvas.</div>
+  </div>
+  <div class="wizard-wrap">
+    <div class="wiz-hdr">
+      <div class="wiz-hdr-ico">🧭</div>
+      <div>
+        <h2>Let's build your <em>story together</em></h2>
+        <p>Tell us what you're working on and we'll guide you to the right structure.</p>
+      </div>
+    </div>
+    <div class="wiz-body">
+      <div class="wiz-steps">
+        <div class="wiz-step">
+          <div class="wiz-step-lbl"><span class="wiz-step-num">1</span>What's your situation?</div>
+          <label for="wizS">Choose the scenario that best fits</label>
+          <select class="wiz-sel" id="wizS">
+            <option value="">— Select your scenario —</option>
+            <option value="values">Launching or refreshing company values</option>
+            <option value="strategy">Presenting a strategy or business case</option>
+            <option value="pulse">Sharing pulse survey or employee feedback results</option>
+            <option value="program">Introducing a new program, tool, or initiative</option>
+            <option value="okr">Setting quarterly goals or OKRs</option>
+            <option value="wins">Showcasing team wins at a QBR or all-hands</option>
+            <option value="change">Leading through a difficult change or setback</option>
+            <option value="inspire">Inspiring or motivating your team</option>
+            <option value="custom">Something else — I'll describe it</option>
+          </select>
+        </div>
+        <div class="wiz-step">
+          <div class="wiz-step-lbl"><span class="wiz-step-num">2</span>Who's your audience?</div>
+          <label for="wizA">Select the primary audience</label>
+          <select class="wiz-sel" id="wizA">
+            <option value="">— Select your audience —</option>
+            <option value="exec">Executive Team / C-Suite</option>
+            <option value="slt">Senior Leadership Team</option>
+            <option value="managers">People Managers</option>
+            <option value="allemployees">All Employees / All-Hands</option>
+            <option value="team">Your Direct Team</option>
+            <option value="emerging">Emerging Leaders</option>
+            <option value="board">Board / Investors</option>
+          </select>
+        </div>
+        <div class="wiz-step">
+          <div class="wiz-step-lbl"><span class="wiz-step-num">3</span>What do you want them to do?</div>
+          <label for="wizG">After hearing your story, they should...</label>
+          <select class="wiz-sel" id="wizG">
+            <option value="">— Select your goal —</option>
+            <option value="approve">Approve or align on a decision</option>
+            <option value="believe">Believe in the vision or direction</option>
+            <option value="change">Change how they think or behave</option>
+            <option value="act">Take a specific action</option>
+            <option value="trust">Trust you and feel connected</option>
+            <option value="celebrate">Feel proud and energized</option>
+            <option value="understand">Understand the why behind a decision</option>
+          </select>
+        </div>
+      </div>
+      <button class="wiz-btn" onclick="buildRec()">Build My Story Recommendation →</button>
+      <div class="rec-panel" id="recPanel">
+        <div class="rec-hdr">
+          <div class="rec-ico">✅</div>
+          <div>
+            <h3 id="recTitle">Here's your recommended approach</h3>
+            <p id="recSub"></p>
+          </div>
+        </div>
+        <div class="rec-insight" id="recInsight"></div>
+        <div class="rec-cards" id="recCards"></div>
+        <div class="rec-aud" id="recAud"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RECIPES -->
+<div id="recipes" class="mode-section mode-build">
+  <div class="sh">
+    <div class="se">Quick Start</div>
+    <div class="st">Story Recipes</div>
+    <div class="sd">Jump straight to a pre-built structure for your exact situation. Each recipe selects the best framework and pre-loads the canvas with scenario-specific prompts. Click any recipe to load it.</div>
+  </div>
+  <div class="recipe-grid">
+    <div class="recipe-card rc-values" onclick="loadRecipe('values')"><span class="r-icon">💎</span><div class="r-name">Core Values Launch or Refresh</div><div class="r-desc">Making the case for new or refreshed values and building genuine belief across leadership.</div><div class="r-fw">Best framework: SCQA</div></div>
+    <div class="recipe-card rc-strategy" onclick="loadRecipe('strategy')"><span class="r-icon">🗺️</span><div class="r-name">Strategy Presentation</div><div class="r-desc">Presenting a strategic plan or business case. Making logic and urgency feel inevitable.</div><div class="r-fw">Best framework: SCQA</div></div>
+    <div class="recipe-card rc-pulse" onclick="loadRecipe('pulse')"><span class="r-icon">📊</span><div class="r-name">Pulse Survey Results</div><div class="r-desc">Sharing employee feedback data honestly and driving meaningful, credible action.</div><div class="r-fw">Best framework: And, But, Therefore</div></div>
+    <div class="recipe-card rc-program" onclick="loadRecipe('program')"><span class="r-icon">🚀</span><div class="r-name">New Program or Tool Rollout</div><div class="r-desc">Introducing a new initiative or platform in a way that creates buy-in, not compliance.</div><div class="r-fw">Best framework: Before-After-Bridge</div></div>
+    <div class="recipe-card rc-okr" onclick="loadRecipe('okr')"><span class="r-icon">🎯</span><div class="r-name">Quarterly Goal Setting (OKRs)</div><div class="r-desc">Launching a goal cycle that connects objectives to purpose and creates energy, not just accountability.</div><div class="r-fw">Best framework: Golden Circle</div></div>
+    <div class="recipe-card rc-wins" onclick="loadRecipe('wins')"><span class="r-icon">🏆</span><div class="r-name">Team Wins at a QBR or All-Hands</div><div class="r-desc">Celebrating achievements in a way that honors real effort and builds forward momentum.</div><div class="r-fw">Best framework: Hero's Arc</div></div>
+    <div class="recipe-card rc-custom" onclick="loadRecipe('custom')"><span class="r-icon">✏️</span><div class="r-name">Custom Story</div><div class="r-desc">Building a story from scratch. You choose the framework and fill in your own canvas.</div><div class="r-fw">You choose your framework</div></div>
+  </div>
+</div>
+
+<!-- CANVAS -->
+<div id="canvas" class="mode-section mode-build">
+  <div class="sh">
+    <div class="se">Draft Your Story</div>
+    <div class="st">Story Canvas</div>
+    <div class="sd">Use the wizard or a recipe to pre-load tailored prompts, or fill in manually. Green dots show which steps are complete. Word count and estimated speaking time appear as you write.</div>
+  </div>
+  <div class="canvas-wrap">
+    <div class="cv-hdr">
+      <div>
+        <div class="cv-title">My <em>Story Draft</em></div>
+        <div class="cv-badge" id="cvBadge">No recipe loaded — select one above or use the Story Builder</div>
+      </div>
+      <select class="cv-fw-sel" id="cvFwSel" onchange="switchFw(this.value)">
+        <option value="scqa">🔷 SCQA</option>
+        <option value="hero">🦸 Hero's Arc</option>
+        <option value="abt">🎬 And, But, Therefore</option>
+        <option value="star">⭐ STAR Method</option>
+        <option value="why">⭕ Golden Circle</option>
+        <option value="bab">🌉 Before-After-Bridge</option>
+        <option value="mountain">⛰️ The Mountain</option>
+        <option value="pixar">✨ Pixar Spine</option>
+      </select>
+    </div>
+    <div class="cv-meta">
+      <div class="cv-mf"><label>Story Title / Working Name</label><input type="text" id="cvTitle" placeholder="e.g. Why We Are Refreshing Our Values" oninput="livePreviewUpdate()"></div>
+      <div class="cv-mf"><label>Story Purpose</label><input type="text" id="cvPurpose" placeholder="e.g. Gain executive alignment on new values"></div>
+      <div class="cv-mf"><label>Audience</label><input type="text" id="cvAud" placeholder="e.g. Executive Team" oninput="updateAI()"></div>
+    </div>
+    <div class="ll-row">
+      <label>Your Logline — The Entire Story in One Sentence</label>
+      <input type="text" id="cvLogline" placeholder="Who wants what, what stands in their way, and what's at stake if they don't get it?" oninput="livePreviewUpdate()">
+    </div>
+    <div id="aiPanel" class="ai-panel"></div>
+    <div class="tension-check" id="tensionCheck">
+      <div class="tc-ico">⚡</div>
+      <div class="tc-msg"><strong>Tension Check</strong>Your draft doesn't seem to contain a conflict, complication, or difficulty yet. Every great story needs something that was at risk, uncertain, or hard. Without tension, this is a report — not a story. Look for the "but" in your experience.</div>
+    </div>
+    <div class="cv-body">
+      <div class="cv-fw-lbl" id="cvFwLbl"></div>
+      <div class="cv-steps" id="cvSteps"></div>
+    </div>
+  </div>
+</div>
+
+<!-- STORY PREVIEW -->
+<div id="preview" class="print-preview-wrap mode-section mode-build">
+  <div class="sh">
+    <div class="se">Your Story</div>
+    <div class="st">Story Preview & Export</div>
+    <div class="sd">Click "Generate Preview" to compile everything you've drafted into a clean, copyable format. Use "Copy All" to paste directly into your slide deck builder, email, or document.</div>
+  </div>
+  <div class="preview-wrap">
+    <div class="pv-hdr">
+      <div>
+        <h3>📄 Story Preview</h3>
+        <p>Compiled from your Story Canvas — ready to copy and paste</p>
+      </div>
+      <div class="pv-actions">
+        <button class="pv-btn pv-btn-gen" onclick="generatePreview()">Generate Preview ↓</button>
+        <button class="pv-btn pv-btn-copy" id="copyBtn" onclick="copyStory()" style="display:none">📋 Copy Draft</button>
+        <button class="pv-btn pv-btn-print" onclick="printPreview()" style="display:none" id="printBtn">🖨 Print / Save PDF</button>
+        <span class="copy-success" id="copySuccess"></span>
+      </div>
+    </div>
+    <div class="pv-content" id="pvContent">
+      <div class="pv-empty">Fill in your Story Canvas above, then click "Generate Preview" to see your compiled story here — ready to copy into any document or presentation.</div>
+    </div>
+    <div id="copyFallback" style="display:none;padding:16px 24px 20px;border-top:1px solid var(--border2);">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:2px;">📋 Your story is selected below</div>
+          <div style="font-size:11px;color:var(--ink3);">Press <strong>Ctrl+C</strong> (Windows) or <strong>Cmd+C</strong> (Mac) to copy, then paste into your document or AI tool.</div>
+        </div>
+        <button onclick="closeCopyFallback()" style="background:none;border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:11px;font-weight:700;cursor:pointer;color:var(--ink3);">✕ Close</button>
+      </div>
+      <textarea id="copyFallbackTa" readonly style="width:100%;height:220px;padding:12px;font-family:'Inter',sans-serif;font-size:12px;line-height:1.65;color:var(--ink);background:var(--cream2);border:1.5px solid var(--border);border-radius:8px;resize:vertical;outline:none;"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- AI STORY COACH -->
+<div id="coach" class="mode-section mode-build">
+  <div class="sh">
+    <div class="se">Refine With AI</div>
+    <div class="st">AI Story Coach</div>
+    <div class="sd">Generate a tailored coaching prompt based on your draft — built around your specific framework, audience, and story. Paste it into Claude, Gemini, ChatGPT, or any AI tool to get expert feedback on your specific story.</div>
+  </div>
+  <div class="coach-wrap">
+    <div class="coach-hdr">
+      <div class="coach-hdr-inner">
+        <div class="coach-hdr-ico">🤖</div>
+        <div>
+          <h2>Your Personal <em>Story Coach</em></h2>
+          <p>This tool reads your draft and generates a framework-aware, audience-aware prompt you can paste into any AI tool. Instead of "make this better," your AI gets precise coaching questions tailored to your exact story — what to look for, what's likely missing, and how to strengthen each beat.</p>
+        </div>
+      </div>
+    </div>
+    <div class="coach-body">
+      <div class="coach-how">
+        <div class="coach-step"><div class="coach-step-num">1</div><h4>Fill Your Canvas</h4><p>Complete your story draft in the Story Canvas above. The more you've written, the more specific the coaching prompt becomes.</p></div>
+        <div class="coach-step"><div class="coach-step-num">2</div><h4>Generate Your Prompt</h4><p>Click below. The tool builds a coaching prompt that knows your framework, your audience, and what you've drafted so far.</p></div>
+        <div class="coach-step"><div class="coach-step-num">3</div><h4>Paste Into Your AI Tool</h4><p>Copy the full prompt — it includes your draft — and paste it into Claude, Gemini, ChatGPT, or any AI tool. Your coaching session begins immediately.</p></div>
+      </div>
+      <button class="coach-gen-btn" onclick="generateCoachPrompt()">🤖 Generate My Coaching Prompt →</button>
+      <div class="coach-output" id="coachOutput">
+        <div class="coach-tabs">
+          <div class="coach-tab active" onclick="switchCoachTab('full',this)">Full Prompt (Paste This)</div>
+          <div class="coach-tab" onclick="switchCoachTab('insight',this)">What to Watch For</div>
+          <div class="coach-tab" onclick="switchCoachTab('tips',this)">Pro Tips for Your Framework</div>
+        </div>
+        <div class="coach-panel active" id="coachPanelFull">
+          <div class="coach-prompt-wrap">
+            <div class="coach-prompt-lbl">
+              <span>Copy the full prompt below and paste into your AI tool of choice</span>
+              <button class="coach-copy-btn" id="coachCopyBtn" onclick="copyCoachPrompt()">📋 Copy Full Prompt</button>
+            </div>
+            <textarea class="coach-ta" id="coachPromptTa" readonly></textarea>
+          </div>
+        </div>
+        <div class="coach-panel" id="coachPanelInsight">
+          <div class="coach-insight">
+            <div class="coach-insight-lbl">💡 Coaching Intelligence for Your Story</div>
+            <div class="coach-insight-txt" id="coachInsightTxt"></div>
+          </div>
+          <div id="coachInsightChecks" style="display:flex;flex-direction:column;gap:8px;"></div>
+        </div>
+        <div class="coach-panel" id="coachPanelTips">
+          <div class="coach-tips" id="coachTipsGrid"></div>
+        </div>
+      </div>
+      <div class="coach-empty" id="coachEmpty" style="display:none;">Your Story Canvas is empty. Fill in at least your title and one story step above, then come back to generate your coaching prompt.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ANATOMY -->
+<div id="anatomy" class="mode-section mode-learn hidden">
+  <div class="sh">
+    <div class="se">Reference — Universal Structure</div>
+    <div class="st">The Anatomy of a Great Story</div>
+    <div class="sd">Every compelling story — regardless of framework — contains these six elements. These are the skeleton that holds your framework together.</div>
+  </div>
+  <div class="anat-flow">
+    <div class="an-item"><div class="an-dot ad1">🪝</div><div class="an-name">The Hook</div><div class="an-time">First 30 sec</div><div class="an-desc">The opening that earns the next 60 seconds. Creates immediate curiosity.</div><div class="an-key">Start in the middle of something — not with context.</div></div>
+    <div class="an-item"><div class="an-dot ad2">🗺️</div><div class="an-name">Context</div><div class="an-time">Brief</div><div class="an-desc">The minimum backstory needed to understand what's at stake.</div><div class="an-key">Context is setup, not story. Keep it tight.</div></div>
+    <div class="an-item"><div class="an-dot ad3">⚡</div><div class="an-name">Tension</div><div class="an-time">The Heart</div><div class="an-desc">The conflict or gap where the story actually lives.</div><div class="an-key">The most skipped element. Don't skip it.</div></div>
+    <div class="an-item"><div class="an-dot ad4">🔄</div><div class="an-name">Turning Point</div><div class="an-time">The Pivot</div><div class="an-desc">A decision or revelation that changes the trajectory.</div><div class="an-key">Be specific. Precision creates power.</div></div>
+    <div class="an-item"><div class="an-dot ad5">✅</div><div class="an-name">Resolution</div><div class="an-time">The Landing</div><div class="an-desc">What happened as a result. Closes the loop cleanly.</div><div class="an-key">Land it cleanly. Don't trail off.</div></div>
+    <div class="an-item"><div class="an-dot ad6">💎</div><div class="an-name">The Meaning</div><div class="an-time">The Gift</div><div class="an-desc">The "so what" — explicitly stated for this audience.</div><div class="an-key">Never leave meaning implicit. State it.</div></div>
+  </div>
+</div>
+
+<!-- FRAMEWORKS -->
+<div id="frameworks" class="mode-section mode-learn hidden">
+  <div class="sh">
+    <div class="se">Reference — All Frameworks</div>
+    <div class="st">8 Story Frameworks for Leaders</div>
+    <div class="sd">Click "Use This Framework" to load it directly into your Story Canvas. The wizard and recipes above recommend which framework fits your situation best.</div>
+  </div>
+  <div class="fw-grid">
+    <div class="fw-card fw-hero"><span class="fw-icon">🦸</span><div class="fw-name">Hero's Arc</div><div class="fw-origin">Joseph Campbell</div><div class="fw-desc">A character faces a challenge, is transformed, and returns with new wisdom. Best for: culture, values, team wins, personal leadership stories.</div><div class="fw-steps"><span class="fw-step">Ordinary World</span><span class="fw-step">The Challenge</span><span class="fw-step">Ordeal</span><span class="fw-step">Transformation</span><span class="fw-step">Return</span></div><button class="fw-use-btn" onclick="loadFwDirect('hero')">Use This Framework</button></div>
+    <div class="fw-card fw-abt"><span class="fw-icon">🎬</span><div class="fw-name">And, But, Therefore</div><div class="fw-origin">Randy Olson · Hollywood</div><div class="fw-desc">The simplest story engine: setup (AND), complication (BUT), resolution (THEREFORE). Best for: pitches, survey results, change stories.</div><div class="fw-steps"><span class="fw-step">AND</span><span class="fw-step">BUT</span><span class="fw-step">THEREFORE</span></div><button class="fw-use-btn" onclick="loadFwDirect('abt')">Use This Framework</button></div>
+    <div class="fw-card fw-star"><span class="fw-icon">⭐</span><div class="fw-name">STAR Method</div><div class="fw-origin">Behavioral Interviewing</div><div class="fw-desc">Structured, evidence-based stories with clear context and impact. Best for: performance conversations, making your case with data.</div><div class="fw-steps"><span class="fw-step">Situation</span><span class="fw-step">Task</span><span class="fw-step">Action</span><span class="fw-step">Result</span></div><button class="fw-use-btn" onclick="loadFwDirect('star')">Use This Framework</button></div>
+    <div class="fw-card fw-why"><span class="fw-icon">⭕</span><div class="fw-name">Golden Circle</div><div class="fw-origin">Simon Sinek</div><div class="fw-desc">Start with purpose, not product. WHY → HOW → WHAT. The most persuasive sequence for values, OKRs, culture, and personal brand.</div><div class="fw-steps"><span class="fw-step">WHY</span><span class="fw-step">HOW</span><span class="fw-step">WHAT</span></div><button class="fw-use-btn" onclick="loadFwDirect('why')">Use This Framework</button></div>
+    <div class="fw-card fw-scqa"><span class="fw-icon">🔷</span><div class="fw-name">SCQA</div><div class="fw-origin">Barbara Minto · McKinsey</div><div class="fw-desc">The consulting gold standard for executive communication. Situation → Complication → Question → Answer. Best for: C-suite, strategy, recommendations.</div><div class="fw-steps"><span class="fw-step">Situation</span><span class="fw-step">Complication</span><span class="fw-step">Question</span><span class="fw-step">Answer</span></div><button class="fw-use-btn" onclick="loadFwDirect('scqa')">Use This Framework</button></div>
+    <div class="fw-card fw-bab"><span class="fw-icon">🌉</span><div class="fw-name">Before-After-Bridge</div><div class="fw-origin">Copywriting · Marketing</div><div class="fw-desc">Paint the current pain. Paint the desired future. Reveal the path across. Best for: program rollouts, change management, vision casting.</div><div class="fw-steps"><span class="fw-step">Before</span><span class="fw-step">After</span><span class="fw-step">Bridge</span></div><button class="fw-use-btn" onclick="loadFwDirect('bab')">Use This Framework</button></div>
+    <div class="fw-card fw-mountain"><span class="fw-icon">⛰️</span><div class="fw-name">The Mountain</div><div class="fw-origin">Narrative Arc</div><div class="fw-desc">Build tension progressively to a peak moment, then descend to resolution with a view you couldn't have had before. Best for: turnaround stories, major wins.</div><div class="fw-steps"><span class="fw-step">Base Camp</span><span class="fw-step">Climb</span><span class="fw-step">Summit</span><span class="fw-step">Descent</span><span class="fw-step">The View</span></div><button class="fw-use-btn" onclick="loadFwDirect('mountain')">Use This Framework</button></div>
+    <div class="fw-card fw-pixar"><span class="fw-icon">✨</span><div class="fw-name">Pixar Spine</div><div class="fw-origin">Pixar · Emma Coats</div><div class="fw-desc">The cause-and-effect chain behind every Pixar film. Once Upon → Every Day → Until One Day → Because of That → Until Finally → Ever Since.</div><div class="fw-steps"><span class="fw-step">Once Upon</span><span class="fw-step">Every Day</span><span class="fw-step">Until One Day</span><span class="fw-step">Because of That</span><span class="fw-step">Finally</span><span class="fw-step">Ever Since</span></div><button class="fw-use-btn" onclick="loadFwDirect('pixar')">Use This Framework</button></div>
+  </div>
+</div>
+
+<!-- PRACTICE STUDIO -->
+<div id="practice" class="mode-section mode-practice hidden">
+  <div class="sh">
+    <div class="se">Daily Skill Building</div>
+    <div class="st">Story Practice Studio</div>
+    <div class="sd">Storytelling is a muscle. This studio gives you a random prompt, a timer, and a place to write — then scores what you created and generates a coaching prompt if you want to go deeper. Five minutes a day, consistently, beats a workshop once a year.</div>
+  </div>
+  <div class="ps-wrap">
+    <div class="ps-hdr">
+      <div class="ps-hdr-inner">
+        <div class="ps-hdr-ico">✏️</div>
+        <div>
+          <h2>Daily Story <em>Sketches</em></h2>
+          <p>Like an artist's daily sketch practice — constrained, low-stakes, and cumulative. No framework picker. No audience selector. Just a prompt, a timer, and the discipline to start before you're ready. That's the skill.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ps-body">
+      <div class="ps-config">
+        <div class="ps-config-card">
+          <h4>⏱ Timer Length</h4>
+          <div class="ps-timer-btns">
+            <button class="ps-tbn" onclick="setTimer(90,this)">90s</button>
+            <button class="ps-tbn active" onclick="setTimer(180,this)">3 min</button>
+            <button class="ps-tbn" onclick="setTimer(300,this)">5 min</button>
+          </div>
+        </div>
+        <div class="ps-config-card" style="grid-column:span 2;">
+          <h4>🔥 Session Streak</h4>
+          <div class="ps-streak">
+            <div class="ps-streak-num" id="psStreakNum">0</div>
+            <div class="ps-streak-detail">
+              <div class="ps-streak-lbl">Stories written this session</div>
+              <div class="ps-streak-sub" id="psStreakSub">Start your first practice story below</div>
+            </div>
+          </div>
+          <div class="ps-streak-dots" id="psStreakDots"></div>
+        </div>
+      </div>
+
+      <div class="ps-prompt-area">
+        <div class="ps-prompt-top">
+          <span class="ps-prompt-lbl">Your Practice Prompt</span>
+          <button class="ps-shuffle" onclick="shufflePrompt()">↺ New Prompt</button>
+        </div>
+        <div id="psPromptCat" class="ps-prompt-cat"></div>
+        <div id="psPromptTxt" class="ps-prompt-txt">Click "New Prompt" to get your first practice story prompt.</div>
+      </div>
+
+      <div class="ps-controls">
+        <button class="ps-start-btn" id="psStartBtn" onclick="startPractice()" disabled>▶ Start Timer &amp; Write</button>
+        <div class="ps-timer-display" id="psTimerDisplay">—</div>
+        <div class="ps-timer-bar"><div class="ps-timer-fill" id="psTimerFill"></div></div>
+      </div>
+
+      <div class="ps-write-area">
+        <textarea class="ps-write-ta" id="psWriteTa" placeholder="Your prompt will appear above. Hit Start — then write without stopping. Don't edit. Don't second-guess. The timer ends the draft, not your judgment.&#10;&#10;The constraint is the practice." disabled oninput="updatePsWc()"></textarea>
+        <div class="ps-write-wc" id="psWriteWc"></div>
+      </div>
+
+      <div class="ps-score-section" id="psScoreSection">
+        <div class="ps-score-hdr">
+          <div>
+            <h3>Self-Score Your Draft</h3>
+            <p>30 seconds. Trust your gut — no re-reading required.</p>
+          </div>
+        </div>
+        <div class="ps-sliders" id="psSlidersWrap">
+          <div class="ps-slider-row">
+            <div><div class="ps-slider-lbl">🪝 Hook</div><div class="ps-slider-sub">Does it open with something specific?</div></div>
+            <input type="range" class="ps-range" id="slHook" min="1" max="5" value="3" oninput="document.getElementById('vHook').textContent=this.value">
+            <div class="ps-slider-val" id="vHook">3</div>
+          </div>
+          <div class="ps-slider-row">
+            <div><div class="ps-slider-lbl">⚡ Tension</div><div class="ps-slider-sub">Is something at risk or uncertain?</div></div>
+            <input type="range" class="ps-range" id="slTension" min="1" max="5" value="3" oninput="document.getElementById('vTension').textContent=this.value">
+            <div class="ps-slider-val" id="vTension">3</div>
+          </div>
+          <div class="ps-slider-row">
+            <div><div class="ps-slider-lbl">🔬 Specificity</div><div class="ps-slider-sub">Are there real details — names, dates, moments?</div></div>
+            <input type="range" class="ps-range" id="slSpec" min="1" max="5" value="3" oninput="document.getElementById('vSpec').textContent=this.value">
+            <div class="ps-slider-val" id="vSpec">3</div>
+          </div>
+          <div class="ps-slider-row">
+            <div><div class="ps-slider-lbl">💎 Meaning</div><div class="ps-slider-sub">Is the "so what" actually stated?</div></div>
+            <input type="range" class="ps-range" id="slMeaning" min="1" max="5" value="3" oninput="document.getElementById('vMeaning').textContent=this.value">
+            <div class="ps-slider-val" id="vMeaning">3</div>
+          </div>
+          <div class="ps-slider-row">
+            <div><div class="ps-slider-lbl">❤️ Energy</div><div class="ps-slider-sub">Would someone lean in listening to this?</div></div>
+            <input type="range" class="ps-range" id="slEnergy" min="1" max="5" value="3" oninput="document.getElementById('vEnergy').textContent=this.value">
+            <div class="ps-slider-val" id="vEnergy">3</div>
+          </div>
+        </div>
+        <div class="ps-score-btns">
+          <button class="ps-submit-score" onclick="submitScore()">Submit Self-Score →</button>
+          <button class="ps-get-ai" onclick="generatePracticePrompt()">🤖 Get AI Coaching Prompt</button>
+        </div>
+        <div class="ps-result-panel" id="psResultPanel">
+          <div class="ps-score-total">
+            <div class="ps-score-ring" id="psScoreRing"></div>
+            <div class="ps-score-msg" id="psScoreMsg"></div>
+          </div>
+          <div class="ps-insights" id="psInsights"></div>
+          <div class="ps-ai-prompt-wrap" id="psAiWrap">
+            <div class="ps-ai-prompt-lbl">
+              <span>🤖 AI coaching prompt — paste into Claude, Gemini, or ChatGPT</span>
+              <button class="ps-ai-copy-btn" onclick="copyPsPrompt()">📋 Copy</button>
+            </div>
+            <textarea class="ps-ai-ta" id="psAiTa" readonly></textarea>
+          </div>
+          <button class="ps-next-btn" onclick="nextPractice()">✏️ Next Story →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRINCIPLES -->
+<div id="principles" class="mode-section mode-learn hidden">
+  <div class="sh">
+    <div class="se">The Craft</div>
+    <div class="st">6 Principles of Unforgettable Stories</div>
+    <div class="sd">Frameworks give you structure. These principles give your story life. The difference between a story that lands and one that doesn't is almost always one of these six things.</div>
+  </div>
+  <div class="prin-grid">
+    <div class="pc" data-n="01"><span class="pc-ico">🪞</span><div class="pc-t">The Audience is the Hero — Not You</div><div class="pc-b">The most common leadership mistake: positioning yourself as the hero. Your job is to be the guide — Gandalf, not Frodo. Your experience exists to serve the audience's growth, not showcase yours. Ask: how does my story make them the protagonist of their own next chapter?</div><div class="pc-q">"Make the customer the hero of your story, not your brand." — Ann Handley</div></div>
+    <div class="pc" data-n="02"><span class="pc-ico">⚡</span><div class="pc-t">Tension Is Not Optional — It IS the Story</div><div class="pc-b">Without conflict, there is no story — only a report. Tension doesn't have to be dramatic. It can be as simple as not knowing whether you made the right call. Resist the temptation to smooth over the difficulty. The messy middle is where your audience leans in.</div><div class="pc-q">"Drama is anticipation mingled with uncertainty." — William Archer</div></div>
+    <div class="pc" data-n="03"><span class="pc-ico">🔬</span><div class="pc-t">Specificity Creates Universality</div><div class="pc-b">The more specific your story, the more universal it becomes. "We had a difficult quarter" connects with no one. "At 11pm on March 4th, sitting in my car in the parking garage, I almost called the whole thing off" connects with everyone who has ever doubted themselves.</div><div class="pc-q">"The more particular, the more universal." — Flannery O'Connor</div></div>
+    <div class="pc" data-n="04"><span class="pc-ico">❤️</span><div class="pc-t">Emotion Opens the Door; Logic Closes the Sale</div><div class="pc-b">People decide emotionally and justify rationally. Story's job is to open the door — create emotional readiness to hear your idea. Then your data walks in. Get this sequence backwards and both become weaker. Story first. Evidence second. Always.</div><div class="pc-q">"Logic makes people think. Emotion makes people act." — Zig Ziglar</div></div>
+    <div class="pc" data-n="05"><span class="pc-ico">🔓</span><div class="pc-t">Your Vulnerability Is Your Credibility</div><div class="pc-b">Leaders filter out moments of doubt, failure, or confusion — worried it makes them look weak. It does the opposite. Acknowledging that you didn't know, that you were scared, that you got it wrong — these are the moments that build trust. Vulnerability is not weakness. It is the price of connection.</div><div class="pc-q">"Vulnerability is the birthplace of innovation, creativity and change." — Brené Brown</div></div>
+    <div class="pc" data-n="06"><span class="pc-ico">🔁</span><div class="pc-t">The Ending Should Echo the Opening</div><div class="pc-b">The most satisfying stories close a loop. Whatever image or question you opened with — return to it at the end, transformed by what happened in between. This creates a sense of inevitability that makes the meaning feel earned rather than stated. It turns a story into an experience.</div><div class="pc-q">"A story should have a beginning, a middle, and an end — but not necessarily in that order." — Godard</div></div>
+  </div>
+</div>
+
+<!-- DELIVERY -->
+<div id="delivery" class="mode-section mode-learn hidden">
+  <div class="sh">
+    <div class="se">The Performance</div>
+    <div class="st">Story Delivery Principles</div>
+  </div>
+  <div class="del-grid">
+    <div class="del-card">
+      <h3>🎙️ The Telling</h3>
+      <div class="di"><div class="di-ico">1️⃣</div><div class="di-t"><strong>Know your opening line cold</strong>Memorize the first sentence only — not the whole story. It gets you past nerves and into the narrative before you can redirect to preamble.</div></div>
+      <div class="di"><div class="di-ico">⏸️</div><div class="di-t"><strong>Practice the pause</strong>After your hook, pause. Silence is not emptiness — it is emphasis. The pause after a key line doubles its impact.</div></div>
+      <div class="di"><div class="di-ico">👁️</div><div class="di-t"><strong>Eye contact at the turning point</strong>Look at one person during the pivotal moment. It makes everyone in the room feel personally spoken to.</div></div>
+      <div class="di"><div class="di-ico">🎯</div><div class="di-t"><strong>Don't over-explain</strong>Narrating emotions ("and it was really hard") weakens what the story already showed. Trust your audience. Let the story do the work.</div></div>
+    </div>
+    <div class="del-card">
+      <h3>⏱️ Story Timing Guide</h3>
+      <div class="di"><div class="di-ico">💡</div><div class="di-t"><strong>Have three versions of every key story</strong>90 seconds, 3 minutes, and 7 minutes. Know which context calls for which. Most leaders default to long. Default to short first, always.</div></div>
+      <div class="timing-g">
+        <div class="tc-card"><div class="tc-d">90s</div><div class="tc-l">The Flash</div><div class="tc-u">Opening a meeting, quick illustration, Slack post</div></div>
+        <div class="tc-card"><div class="tc-d">3 min</div><div class="tc-l">The Standard</div><div class="tc-u">Presentation opening, team kickoff, culture moment</div></div>
+        <div class="tc-card"><div class="tc-d">7 min</div><div class="tc-l">The Full Arc</div><div class="tc-u">Keynote, major pitch, all-hands, awards ceremony</div></div>
+      </div>
+      <div class="di" style="margin-top:10px;"><div class="di-ico">🔚</div><div class="di-t"><strong>Slow down for the ending</strong>Leaders rush endings when nervous. The meaning is the gift you came to give. Give it clearly, then stop talking.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PREFLIGHT -->
+<div id="preflight" class="mode-section mode-learn hidden">
+  <div class="sh">
+    <div class="se">Final Check</div>
+    <div class="st">Pre-Flight Story Check</div>
+  </div>
+  <p class="pf-intro">Before telling this story in a high-stakes setting, work through this checklist. Each item targets the most common gaps between a story that lands and one that doesn't. Click to mark each complete.</p>
+  <div class="pf-grid" id="pfGrid"></div>
+  <div class="pf-result" id="pfResult">Work through the checklist to see your story readiness.</div>
+</div>
+
+<!-- STORY BANK -->
+<div id="bank">
+  <div class="sh">
+    <div class="se">Your Library</div>
+    <div class="st">Story Bank</div>
+    <div class="sd">Every leader should have 8–12 stories ready to tell at any moment. Use these cards to capture story ideas as they surface. Click the framework tag to cycle through options.</div>
+  </div>
+  <div class="bank-grid">
+    <div class="bank-card"><div class="bn">Story 01</div><input class="bt" type="text" placeholder="Give this story a working title..."><textarea class="bn-ta" rows="4" placeholder="Key details, the tension point, main insight...&#10;&#10;When to tell it:"></textarea><span class="bn-tag" onclick="cycleTag(this)">Framework: SCQA</span></div>
+    <div class="bank-card"><div class="bn">Story 02</div><input class="bt" type="text" placeholder="Give this story a working title..."><textarea class="bn-ta" rows="4" placeholder="Key details, the tension point, main insight...&#10;&#10;When to tell it:"></textarea><span class="bn-tag" onclick="cycleTag(this)">Framework: Hero's Arc</span></div>
+    <div class="bank-card"><div class="bn">Story 03</div><input class="bt" type="text" placeholder="Give this story a working title..."><textarea class="bn-ta" rows="4" placeholder="Key details, the tension point, main insight...&#10;&#10;When to tell it:"></textarea><span class="bn-tag" onclick="cycleTag(this)">Framework: Golden Circle</span></div>
+    <div class="bank-card"><div class="bn">Story 04</div><input class="bt" type="text" placeholder="Give this story a working title..."><textarea class="bn-ta" rows="4" placeholder="Key details, the tension point, main insight...&#10;&#10;When to tell it:"></textarea><span class="bn-tag" onclick="cycleTag(this)">Framework: ABT</span></div>
+    <div class="bank-card"><div class="bn">Story 05</div><input class="bt" type="text" placeholder="Give this story a working title..."><textarea class="bn-ta" rows="4" placeholder="Key details, the tension point, main insight...&#10;&#10;When to tell it:"></textarea><span class="bn-tag" onclick="cycleTag(this)">Framework: The Mountain</span></div>
+    <div class="bank-card"><div class="bn">Story 06</div><input class="bt" type="text" placeholder="Give this story a working title..."><textarea class="bn-ta" rows="4" placeholder="Key details, the tension point, main insight...&#10;&#10;When to tell it:"></textarea><span class="bn-tag" onclick="cycleTag(this)">Framework: Pixar Spine</span></div>
+  </div>
+</div>
+
+<div class="action-bar">
+  <button class="btn btn-out" onclick="clearCanvas()">↺ Clear Canvas</button>
+</div>
+
+</div>
+<div class="footer">Leadership Storytelling Toolkit · Docebo People Team · Inspired by Campbell, Sinek, Olson, Minto, and Brown</div>
+<script>
+// ═══ DATA ════════════════════════════════════════════════════════
+
+var fwLabels = ["Hero's Arc","ABT","Golden Circle","STAR","SCQA","Before-After-Bridge","The Mountain","Pixar Spine"];
+
+var audienceData = {
+  exec:{col:"#0057FF",bg:"rgba(0,87,255,0.12)",bdr:"rgba(0,87,255,0.3)",label:"Executive Team / C-Suite",cares:"Business impact, ROI, competitive position, speed to execution, risk",skeptical:"Vague vision without a plan, emotional appeals without business grounding, long preambles before the point",adjust:"Lead with the answer, not the buildup. State your recommendation in the first 60 seconds. Use data to confirm, not convince. End with a clear, specific ask.",tips:["Start with the conclusion — they can ask for context if they want it","One key data point lands harder than five","Frame everything in terms of risk: cost of inaction matters more than benefit of action","Always end with a clear, specific, time-bound ask"]},
+  slt:{col:"#06065D",bg:"rgba(6,6,93,0.08)",bdr:"rgba(6,6,93,0.2)",label:"Senior Leadership Team",cares:"Organizational impact, cross-functional alignment, team execution, culture signal",skeptical:"Siloed thinking, anything that creates more work without clear ownership or return",adjust:"Balance vision with operational reality. Show you understand their execution challenges. Give them the language to cascade this to their own teams.",tips:["Acknowledge the operational complexity honestly","Show how this connects to what they're already working on","Give them language they can use with their own teams","Be explicit about what you need from each person specifically"]},
+  managers:{col:"#00b894",bg:"rgba(0,184,148,0.08)",bdr:"rgba(0,184,148,0.3)",label:"People Managers",cares:"What does this mean for my team? How do I explain this? What do I need to do differently?",skeptical:"Top-down mandates without context, corporate speak, anything that adds work without visible value",adjust:"Lead with the human story, not the strategy. Tell them what this means for the people on their teams. Give them practical language and an actionable plan.",tips:["Start with the employee experience, not the business case","Be specific about what changes and what stays the same","Give them actual scripts or talking points they can use","Acknowledge this adds to their plate and show you respect that"]},
+  allemployees:{col:"#7E2EE9",bg:"rgba(126,46,233,0.08)",bdr:"rgba(126,46,233,0.25)",label:"All Employees",cares:"How does this affect me? Is this real or corporate theater? Does leadership actually care?",skeptical:"Polished corporate messaging that feels inauthentic, announcements without real change following",adjust:"This audience has the lowest tolerance for corporate speak and the highest need for authenticity. Use personal story. Acknowledge what's hard. Be human before being strategic.",tips:["Personal vulnerability earns more trust than polished messaging","Acknowledge the skepticism directly — don't pretend it doesn't exist","Connect to their daily experience, not the company's goals","Make the 'what happens next' crystal clear and specific"]},
+  team:{col:"#00b894",bg:"rgba(0,184,148,0.08)",bdr:"rgba(0,184,148,0.3)",label:"Your Direct Team",cares:"Do you actually see and value our work? What does this mean for us specifically?",skeptical:"Generic praise, disconnected strategy, anything that feels templated or rehearsed",adjust:"This is your highest-trust audience. Be more vulnerable than feels comfortable. Specificity matters enormously — name names, cite specific moments, acknowledge specific contributions.",tips:["Name specific people and specific contributions","Share your own doubts and learning — they can handle it","Be honest about what you don't know yet","Make it clear what this means for each person specifically"]},
+  emerging:{col:"#B627C6",bg:"rgba(182,39,198,0.08)",bdr:"rgba(182,39,198,0.25)",label:"Emerging Leaders",cares:"What can I learn from this? How does this apply to my own leadership journey?",skeptical:"Overly polished success stories that skip the struggle, advice that doesn't acknowledge where they are",adjust:"This audience craves real stories over highlight reels. Your failures are more valuable teaching material than your successes. Frame everything as a lesson they can apply.",tips:["Your failure stories are worth more than your success stories here","Make the learning explicit — don't assume they'll draw it themselves","Connect to the leadership challenges they're currently facing","Invite reflection: 'What would you have done?' creates powerful engagement"]},
+  board:{col:"#06065D",bg:"rgba(6,6,93,0.08)",bdr:"rgba(6,6,93,0.2)",label:"Board / Investors",cares:"Return, risk, market position, management capability, confidence in the plan",skeptical:"Optimism without evidence, problems discovered late, surprises, unclear path to value",adjust:"Boards need to feel your command of the situation — both opportunity and risk. Acknowledge challenges before they ask. Be precise with numbers.",tips:["Acknowledge risks proactively — it builds more confidence than hiding them","Lead with the metric that matters most, not the one that looks best","Show cause-and-effect thinking, not just outcomes","Make your narrative make the numbers feel inevitable, not surprising"]}
+};
+
+// ═══ FRAMEWORK DEFINITIONS ═══════════════════════════════════════
+
+var fwDefs = {
+  scqa:{label:"🔷 SCQA Framework",color:"#7E2EE9",
+    steps:[
+      {b:"Situation",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"Establish shared reality. What does your audience already know and agree is true? State the context in terms they will recognize and nod at.\n\nThis is NOT your insight — it is the foundation you are building on. Start with something genuinely shared.",tip:"Tip: If your audience disagrees with the Situation, you've lost them before you started. Begin with something truly common."},
+      {b:"Complication",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"Introduce the destabilizing fact. Something has changed, is changing, or is at risk — making the Situation unstable. What is the 'but' that disrupts the comfortable reality you just established?\n\nTry: 'But [something changed / went wrong / was revealed]...'",tip:"Tip: The Complication creates urgency. Without it, your recommendation sounds like a nice idea. With it, it sounds necessary."},
+      {b:"Question",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"State the question the Complication naturally creates. Your audience is already thinking it — give it voice. This creates the expectation your Answer will satisfy.\n\nTry: 'So the question becomes: [the natural question the complication raises]...'",tip:"Tip: The Question should feel inevitable. If it doesn't feel natural, your Situation or Complication needs work."},
+      {b:"Answer",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"Deliver the Answer directly and upfront — BEFORE your supporting evidence. This is your recommendation, insight, or call to action stated clearly.\n\nIn executive communication, the answer always comes first. Then you prove it.\n\nTry: 'The answer is [clear, direct statement of your recommendation]...'",tip:"Tip: Most presenters bury the answer in slide 14. SCQA demands you state it upfront. Trust your audience to hear reasoning after the recommendation."}
+    ]},
+  hero:{label:"🦸 Hero's Arc",color:"#0057FF",
+    steps:[
+      {b:"Ordinary World",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"Describe the 'before' — the normal state of things. Who is the character (you or someone else) before the challenge begins? What was the established reality that everyone understood?",tip:"Tip: Keep this short. The audience needs just enough to understand what is about to change."},
+      {b:"The Call",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"What happened that disrupted the normal world? What challenge, opportunity, or crisis arrived that couldn't be ignored? What was the moment the old normal became insufficient?",tip:"Tip: This should feel like a door opening. Something arrives that requires a response."},
+      {b:"The Ordeal",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"What was the hardest part? The darkest moment? What did you have to face, sacrifice, or risk to move forward?\n\nDon't gloss over this. The depth of the ordeal determines the value of the transformation.",tip:"Tip: This is where most leadership stories are weakest. Lean into the difficulty. The more real this is, the more your audience connects."},
+      {b:"Transformation",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"What changed? What did you discover, decide, or become as a result of the ordeal? What was the turning point — the moment things shifted?\n\nTransformation is internal, not just external. What changed in how you see, think, or lead?",tip:"Tip: The external outcome matters less than the internal shift. What is different about this person now?"},
+      {b:"Return & Meaning",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"What is the new normal? What wisdom did you bring back? What does this story mean for the people in the room right now?\n\nThe return gift is the insight you offer the audience. Make it explicit and generous.",tip:"Tip: The story existed to create this moment. State the meaning clearly, then give it to your audience."}
+    ]},
+  abt:{label:"🎬 And, But, Therefore",color:"#B627C6",
+    steps:[
+      {b:"AND — Setup",bg:"rgba(182,39,198,0.1)",c:"#B627C6",ph:"Establish the world. What was the situation? What was true, and what was happening? Build the context so the 'but' lands with impact.\n\nTry: '[Context] AND [more context] AND [more context]...'",tip:"Tip: Stack enough context that the BUT creates genuine surprise or tension. Without a strong AND, the BUT has nothing to push against."},
+      {b:"BUT — Complication",bg:"rgba(182,39,198,0.1)",c:"#B627C6",ph:"Introduce the complication. Something changed, went wrong, or created a problem that couldn't be ignored. This is the hinge of the entire story.\n\nTry: 'BUT [something changed / went wrong / was discovered that disrupted everything]...'",tip:"Tip: The BUT is the most important word in the story. Without it, there is no story — only an update. Make it real and specific."},
+      {b:"THEREFORE — Resolution",bg:"rgba(182,39,198,0.1)",c:"#B627C6",ph:"Because of the complication, something had to happen. What did you do, decide, or discover? What followed as a direct consequence?\n\nTry: 'THEREFORE [action taken / decision made / outcome / meaning for the audience right now]...'",tip:"Tip: Therefore creates causality and momentum. It turns events into a narrative. Make the connection between the BUT and THEREFORE explicit."}
+    ]},
+  star:{label:"⭐ STAR Method",color:"#06065D",
+    steps:[
+      {b:"Situation",bg:"rgba(6,6,93,0.1)",c:"#06065D",ph:"Set the scene. What was the context? When and where did this happen? What was the broader business or team situation that provides the backdrop for your story?",tip:"Tip: Be specific about time and place. 'Last March during our product launch' is more engaging than 'a while ago.'"},
+      {b:"Task",bg:"rgba(6,6,93,0.1)",c:"#06065D",ph:"What was your specific responsibility in this situation? What were you asked or expected to do? What was the goal or challenge you were accountable for?",tip:"Tip: Make your role clear without overstating it. The Task is about your specific responsibility, not just what happened around you."},
+      {b:"Action",bg:"rgba(6,6,93,0.1)",c:"#06065D",ph:"What did you actually do? Be specific about the steps, decisions, and choices you made. This is where your leadership, judgment, or skill becomes visible to the audience.",tip:"Tip: 'We' stories share credit; 'I' stories demonstrate your specific contribution. Use deliberately based on your purpose."},
+      {b:"Result",bg:"rgba(6,6,93,0.1)",c:"#06065D",ph:"What happened as a result? Quantify where possible (%, $, time, scale). What was the impact on the team, customer, or business?\n\nThen add the meaning: 'And what this experience taught me was...' — this elevates it from a report to a story.",tip:"Tip: A result without meaning is just an outcome. Always close with the lesson or insight."}
+    ]},
+  why:{label:"⭕ Golden Circle",color:"#00b894",
+    steps:[
+      {b:"WHY — Your Belief",bg:"rgba(0,184,148,0.1)",c:"#007a60",ph:"Start here: WHY do you believe in this? Not what you are doing, not how — the core belief or purpose that makes this work meaningful.\n\nWhat do you believe about people, organizations, or the world that makes this matter?\n\nTry: 'I believe that...'",tip:"Tip: This is the hardest to articulate and the most powerful to hear. Most leaders skip it entirely. The WHY is where trust lives."},
+      {b:"HOW — Your Approach",bg:"rgba(0,184,148,0.1)",c:"#007a60",ph:"HOW do you act on that belief? What are the principles, behaviors, or ways of working that are the direct expression of your WHY in the real world?\n\nThe HOW should feel like a natural consequence of the WHY.",tip:"Tip: If someone heard your WHY, the HOW should feel inevitable. If it doesn't, the WHY needs more work."},
+      {b:"WHAT — Your Evidence",bg:"rgba(0,184,148,0.1)",c:"#007a60",ph:"WHAT is the concrete proof? What specific things do you do, make, or deliver that are the visible expression of your WHY and HOW?\n\nGround the belief in specific reality and measurable outcomes.",tip:"Tip: This is where most leaders start — and that's the mistake. The WHAT only means something once the WHY has created the context for it."}
+    ]},
+  bab:{label:"🌉 Before-After-Bridge",color:"#0057FF",
+    steps:[
+      {b:"BEFORE — The Current Pain",bg:"rgba(0,87,255,0.1)",c:"#0057FF",ph:"Paint the current state vividly and honestly. What does the world look like now — with the problem, the gap, or the challenge? Make the audience feel the friction of this reality.\n\nWhat is being lost, delayed, or made unnecessarily hard right now?",tip:"Tip: Specificity makes the Before real. 'Teams spending 40% of their time on work that doesn't create value' hits harder than 'we have inefficiencies.'"},
+      {b:"AFTER — The Desired Future",bg:"rgba(0,87,255,0.1)",c:"#0057FF",ph:"Now paint the future state. What does the world look like once the problem is solved or the change is made? Help the audience feel the relief and possibility of this reality.\n\nWhat becomes possible that wasn't possible before?",tip:"Tip: The After should feel like a genuine exhale. Make it concrete enough that people can see themselves in it."},
+      {b:"BRIDGE — The Path Across",bg:"rgba(0,87,255,0.1)",c:"#0057FF",ph:"Reveal the bridge — how you get from Before to After. This is where your idea, recommendation, or call to action lives.\n\nWhat specifically needs to happen? Who does what? The Bridge is most powerful when Before and After are vivid enough that it feels like the only logical path.",tip:"Tip: The Bridge is not your full project plan. It is the key insight or action that makes the After reachable from here."}
+    ]},
+  mountain:{label:"⛰️ The Mountain",color:"#f39c12",
+    steps:[
+      {b:"Base Camp",bg:"rgba(243,156,18,0.1)",c:"#b7770d",ph:"Set the scene at the beginning. Who are we? Where are we starting from? What is the goal or challenge that requires the climb? What were the conditions and stakes at the start?",tip:"Tip: Base Camp is about grounding. Give the audience just enough to understand the scale of what comes next."},
+      {b:"The Climb",bg:"rgba(243,156,18,0.1)",c:"#b7770d",ph:"This is where tension builds progressively. What obstacles, setbacks, and complications arose? Stack them — each one a step up the mountain. What made this harder than expected?\n\nDon't resolve anything yet. Let the tension build.",tip:"Tip: The quality of the summit is determined by the quality of the climb. The more real the struggle here, the more earned the resolution."},
+      {b:"The Summit",bg:"rgba(243,156,18,0.1)",c:"#b7770d",ph:"The peak moment — maximum stakes, maximum pressure, maximum uncertainty. What was the hardest single moment? The decision point where everything hung in the balance?\n\nBe specific. Make the audience feel the altitude.",tip:"Tip: This is the held breath of the story. Don't rush past it."},
+      {b:"The Descent",bg:"rgba(243,156,18,0.1)",c:"#b7770d",ph:"What happened after the summit? How did things resolve? What was the outcome — the tangible result of the climb?\n\nGive the resolution room to breathe. Don't rush past it.",tip:"Tip: The descent should feel earned, not rushed. The audience has been holding tension — give them time to release it."},
+      {b:"The View",bg:"rgba(243,156,18,0.1)",c:"#b7770d",ph:"What can you see from here that you couldn't see from below? This is the meaning — the wisdom earned by making the climb.\n\nWhat does this story give the audience for their own journey?",tip:"Tip: The View is the gift. The story existed to create this perspective. State it with conviction."}
+    ]},
+  pixar:{label:"✨ Pixar Spine",color:"#FF5DD8",
+    steps:[
+      {b:"Once upon a time...",bg:"rgba(255,93,216,0.1)",c:"#B627C6",ph:"Establish the world. Who is our character? What is the context? What makes this person or situation worth following?\n\nTry: 'Once upon a time, [character] was [situation/context]...'",tip:"Tip: Make us care about the character immediately. The opening creates the emotional investment that carries the whole story."},
+      {b:"Every day...",bg:"rgba(255,93,216,0.1)",c:"#B627C6",ph:"What was the pattern? The routine? The normal state of things before everything changed?\n\nTry: 'Every day, [they did X / the team did Y / the company operated like Z]...'\n\nThis creates the contrast that makes the disruption meaningful.",tip:"Tip: 'Every day' creates the before. Without it, the 'until one day' has no power."},
+      {b:"Until one day...",bg:"rgba(255,93,216,0.1)",c:"#B627C6",ph:"The disruption. The moment the pattern broke. What happened that changed everything and made the old normal impossible to return to?\n\nBe precise: when exactly? What exactly happened? Name the specific moment.",tip:"Tip: This is the hinge of the entire story. The more specific you are about this moment, the more powerful the story."},
+      {b:"Because of that...",bg:"rgba(255,93,216,0.1)",c:"#B627C6",ph:"The chain of consequence. What happened as a direct result? What did it force — actions, decisions, discoveries?\n\nYou can stack multiple 'because of that' beats to build momentum toward the resolution.",tip:"Tip: Cause and effect is what turns events into story. Make the connections between beats explicit."},
+      {b:"Until finally...",bg:"rgba(255,93,216,0.1)",c:"#B627C6",ph:"The resolution. What was the outcome? How did the chain of consequences ultimately land?\n\nTry: 'Until finally, [what was achieved / decided / transformed / discovered]...'",tip:"Tip: 'Finally' signals release. The audience has been holding something since 'until one day.' Give them the exhale."},
+      {b:"Ever since then...",bg:"rgba(255,93,216,0.1)",c:"#B627C6",ph:"The new normal and the meaning. What is different now? What does this mean for the future? What is the gift this story gives to the room right now?\n\nTry: 'Ever since then, [what is different / what is now true / what this means for us today]...'",tip:"Tip: 'Ever since then' transforms the story from a past event into a present truth. This is the lasting meaning."}
+    ]}
+};
+
+// ═══ RECIPE OVERRIDES ════════════════════════════════════════════
+
+var recipeOverrides = {
+  values:{fw:"scqa",badge:"💎 Core Values Launch or Refresh",title:"Why We Are Refreshing Our Values",purpose:"Build executive alignment on new values",
+    steps:[
+      {b:"Situation",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"What does the executive team already know and agree is true about your current values?\n\nExample: 'Our values have guided us for X years. They reflect who we were when we were a [size/stage] company and have served us in [specific ways].'\n\nState this as fact your audience already holds — not your opinion.",tip:"Tip: Acknowledge the current values honestly. Don't make them sound like failures. The Complication will do the work of creating the case for change."},
+      {b:"Complication",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"What has changed that makes the current values no longer fully serve where Docebo is heading?\n\nBe specific — consider: growth trajectory, acquisition of 365Talents, global expansion, employee feedback from listening sessions, or the gap between stated values and actual behaviors.\n\nWhat did your employee data or listening sessions reveal about this gap?",tip:"Tip: The strongest Complication combines external change (where the company is going) with internal signal (what employees actually told you). Both together make the case irresistible."},
+      {b:"Question",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"Given this reality, what question does the complication naturally create for the executive team?\n\nExample: 'So the question becomes: if our values are going to guide how we work and who we hire over the next five years of growth — do the current ones still say what we actually believe, or do we need to be intentional about redefining them?'",tip:"Tip: State the question they are already thinking. This creates the expectation your Answer will satisfy, and makes the recommendation feel like it answers something real."},
+      {b:"Answer — The New Values",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"State the new values clearly and directly upfront.\n\nThen tell the story behind each one: What specific insight, employee voice, or moment led to this value being chosen? What did you almost choose instead?\n\nFor each value:\n• [Value name] — [One-sentence definition]\n• The story behind why we chose this one\n• What this value asks of us in practice",tip:"Tip: The story behind each value is as important as the value itself. It makes the values feel discovered — emerging from the real Docebo — rather than invented by a committee."}
+    ]},
+  pulse:{fw:"abt",badge:"📊 Pulse Survey Results",title:"What Our Employees Told Us",purpose:"Share results honestly and commit to action",
+    steps:[
+      {b:"AND — What We Heard You Say",bg:"rgba(182,39,198,0.1)",c:"#B627C6",ph:"Establish what is true and working — the positive signal, participation rate, themes of strength.\n\nAND our participation rate was [X]%, AND employees told us that [key strength themes], AND overall [positive result or trend]...\n\nBuild enough positive foundation that the BUT lands with genuine weight.",tip:"Tip: Start with what is true and working. Do not lead with problems. The AND creates the credibility that makes the BUT trustworthy."},
+      {b:"BUT — The Real Signal",bg:"rgba(182,39,198,0.1)",c:"#B627C6",ph:"Now name the tensions honestly. What did the data tell you that was hard to hear? Where are the gaps between stated values and actual experience?\n\nBUT employees also told us that [honest tension 1], BUT we heard clearly that [tension 2], BUT the data shows [specific finding that requires a response]...\n\nUse their language, not corporate summaries.",tip:"Tip: This is where your credibility lives. The more honestly you name what the data said, the more trust you build. Do NOT soften or minimize the hard stuff."},
+      {b:"THEREFORE — Our Commitments",bg:"rgba(182,39,198,0.1)",c:"#B627C6",ph:"Because of what you told us, here is what we are going to do. Be specific. Name the actions, the owners, and the timelines.\n\nTHEREFORE we are committing to:\n• [Specific action 1] by [date] — owned by [person/team]\n• [Specific action 2] by [date] — owned by [person/team]\n• [How we will report back on progress]\n\nAnd here is what we are NOT able to change, and why.",tip:"Tip: Vague commitments destroy more trust than no commitments at all. Name specific, measurable actions with specific timelines — and be honest about what you cannot change."}
+    ]},
+  program:{fw:"bab",badge:"🚀 New Program or Tool Rollout",title:"Introducing [Program/Tool Name]",purpose:"Create genuine buy-in, not compliance",
+    steps:[
+      {b:"BEFORE — The Current Pain",bg:"rgba(0,87,255,0.1)",c:"#0057FF",ph:"Paint the current state honestly from the audience's perspective. What friction, inefficiency, or gap exists today that your audience actually experiences?\n\nUse their words. Quote what you've heard from managers or employees about this pain. Make them feel genuinely seen before you propose any solution.",tip:"Tip: Don't describe the pain from the organization's perspective — describe it from the user's perspective. 'I spend two hours every week doing X manually' is more powerful than 'we have process inefficiencies.'"},
+      {b:"AFTER — The Better Future",bg:"rgba(0,87,255,0.1)",c:"#0057FF",ph:"Paint the future state in concrete, specific terms. What does a week, a conversation, or a process look like once this program or tool is fully adopted?\n\nMake the After feel achievable and desirable — not a distant utopia. Name specific tasks that become easier, faster, or better.",tip:"Tip: The After should feel like a genuine relief, not a sales pitch. The more specific you are, the more real it becomes."},
+      {b:"BRIDGE — Why This, Why Now",bg:"rgba(0,87,255,0.1)",c:"#0057FF",ph:"Reveal the bridge: what specifically makes this program or tool the right path from Before to After?\n\nAddress the real questions in the room:\n• Why this solution over alternatives?\n• What does adoption require from the audience?\n• What support is available?\n• What is the timeline?\n• What specifically do you need from them now?",tip:"Tip: The Bridge is where trust is won or lost. Acknowledge the learning curve honestly. People can handle reality — they cannot handle being surprised by it later."}
+    ]},
+  okr:{fw:"why",badge:"🎯 Quarterly Goal Setting (OKRs)",title:"Our Q[X] Goals — and Why They Matter",purpose:"Connect OKRs to purpose, not just accountability",
+    steps:[
+      {b:"WHY — The Belief Behind the Goals",bg:"rgba(0,184,148,0.1)",c:"#007a60",ph:"Start with purpose, not numbers. WHY do these specific goals matter this quarter?\n\nWhat do you believe about where the company is headed, what customers need, or what the team is capable of — that makes these the right priorities right now?\n\nTry: 'I believe that this quarter, the most important thing we can do for [customers / the company / our team] is... because...'\n\nIf you can't articulate the WHY, the goals probably need revision.",tip:"Tip: This is the most important and most skipped part of any OKR launch. If people don't understand WHY these goals, they will execute narrowly without judgment when things get hard."},
+      {b:"HOW — The Principles Guiding Our Pursuit",bg:"rgba(0,184,148,0.1)",c:"#007a60",ph:"HOW will we pursue these goals? What are the behaviors, decision-making principles, or ways of working that reflect our values as we go after these objectives?\n\nThis is NOT the project plan — it is the character of how we work. What do we prioritize when things conflict?",tip:"Tip: The HOW creates alignment on tradeoffs. When people share principles, they can make good decisions independently without escalating everything."},
+      {b:"WHAT — The Goals Themselves",bg:"rgba(0,184,148,0.1)",c:"#007a60",ph:"Now present the specific OKRs. For each one:\n\n• Objective: [What we want to achieve — stated as an inspiring outcome]\n• Key Results: [How we measure success — specific, measurable, time-bound]\n• WHY connection: [One sentence connecting this metric back to the belief you stated above]\n\nMake each number feel like an expression of your belief, not an assignment handed down.",tip:"Tip: Each Key Result should feel like a direct expression of the WHY and HOW. If the connection is unclear, the goal probably needs revision."}
+    ]},
+  wins:{fw:"hero",badge:"🏆 Team Wins at a QBR or All-Hands",title:"What This Team Pulled Off",purpose:"Honor real effort and build forward momentum",
+    steps:[
+      {b:"Ordinary World — Where We Started",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"Set the stage. Where was the team at the beginning of this period? What were the conditions, constraints, or challenges they started from?\n\nBe honest about what the starting point looked like — the tougher the starting conditions, the more meaningful the achievement.",tip:"Tip: Don't start with the win. Start with where people were before the win. The contrast is what creates meaning."},
+      {b:"The Call — What Was Asked of Them",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"What challenge, goal, or ask were they given? What did success require of them — in terms of effort, skills, coordination, or resilience?\n\nName the specific challenge clearly so the achievement is proportional to it.",tip:"Tip: The Call creates the stakes. Without it, the achievement floats without context."},
+      {b:"The Ordeal — What It Actually Took",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"This is the most important part. What was hard? What obstacles, setbacks, or moments of doubt arose during the journey?\n\nName specific people, specific moments, specific decisions made under pressure. This is where genuine recognition lives — not in the polished outcome, but in acknowledging what it actually cost to get there.",tip:"Tip: This is where most recognition stories fail. They skip the struggle and go straight to the trophy. The struggle is the story. Name it specifically."},
+      {b:"Transformation — What They Became",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"What is different about this team or these individuals now because of what they went through?\n\nWhat capability was built? What was demonstrated that wasn't certain before? What does this achievement prove about who they are?",tip:"Tip: This turns a win story into a growth story. It tells people not just that they succeeded, but what they became by succeeding."},
+      {b:"Return — The Gift and What's Next",bg:"rgba(0,87,255,0.12)",c:"#0057FF",ph:"What does this achievement make possible? What does it say about what this team can do next?\n\nClose with the meaning: what should everyone carry forward from this? What does this win tell us about who we are and what we're capable of?",tip:"Tip: The best win stories aren't celebrations of the past — they are launchpads for the future. Close by pointing forward with conviction."}
+    ]},
+  strategy:{fw:"scqa",badge:"🗺️ Strategy Presentation",title:"Our Strategic Direction",purpose:"Make the logic and urgency feel inevitable",
+    steps:[
+      {b:"Situation",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"Establish the shared reality your audience already knows. What is the current state of the business, market, or competitive landscape that provides the foundation for your strategy?\n\nThis is not your analysis — it is the common ground you are both standing on.",tip:"Tip: Start with what is genuinely agreed upon. If even the Situation is contested, you need a different conversation first."},
+      {b:"Complication",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"What is changing, threatening, or creating new pressure that makes the current approach insufficient?\n\nBe specific: What market shift, competitive move, internal capability gap, or organizational reality creates urgency? What happens if you stay the course?",tip:"Tip: The Complication is the most important element in any strategy presentation. Without a compelling one, your strategy sounds like a preference, not a necessity."},
+      {b:"Question",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"What question does the Complication force the organization to answer?\n\nTry: 'So the question becomes: given [the complication], what must we do differently to [achieve the outcome we're committed to]?'\n\nThis question should feel like it was already in the room before you walked in.",tip:"Tip: If you state the Question well, your audience will already be leaning toward your Answer before you state it."},
+      {b:"Answer — The Strategic Direction",bg:"rgba(126,46,233,0.15)",c:"#7E2EE9",ph:"State the strategic direction clearly and upfront — before the supporting evidence.\n\nThen walk through:\n• The 2–3 strategic priorities that express this direction\n• The key bets you're making and why\n• What this requires the organization to do differently\n• The metrics that will tell you it's working\n• The specific ask from this audience",tip:"Tip: Executives can ask for more detail. They cannot un-hear a disorganized presentation. Lead with clarity."}
+    ]},
+  custom:{fw:"scqa",badge:"✏️ Custom Story",title:"",purpose:"",steps:null}
+};
+
+// ═══ WIZARD DATA ══════════════════════════════════════════════════
+
+var wizRecs = {
+  values:{primary:{fw:"scqa",why:"SCQA is recommended because you are making a logical case for change. Your audience needs to hear the current reality, what is destabilizing it, the natural question that creates, and your answer — in that sequence."},alt:{fw:"why",why:"Golden Circle works if the emotional WHY needs more weight — if you want the audience to feel the purpose behind the values before evaluating the specific choices."},insight:"You have two stories nested inside each other: (1) why a refresh is necessary at all, and (2) why you landed on these specific values. SCQA handles both by building the case for change before revealing the answer."},
+  strategy:{primary:{fw:"scqa",why:"Strategy presentations fail most often because they lead with the plan rather than the problem. SCQA forces you to establish why action is necessary before asking anyone to evaluate your proposed direction."},alt:{fw:"bab",why:"Before-After-Bridge works when the strategy is fundamentally about transformation — when the pain of the current state needs to be viscerally felt before the strategy can feel necessary."},insight:"The most common strategy presentation mistake is leading with the solution before establishing a compelling reason why the current approach is insufficient. Your Complication is your most important slide."},
+  pulse:{primary:{fw:"abt",why:"Survey results have a natural AND-BUT-THEREFORE structure: here is what we hoped (AND), here is what we actually heard (BUT), here is what we are going to do (THEREFORE). The BUT is where your credibility lives."},alt:{fw:"scqa",why:"SCQA works well when the results contain a specific finding that requires a strategic response — when the data challenges an assumption leadership held about the organization."},insight:"Survey results are data. Your job is to turn them into a story that honors what employees said, acknowledges tension honestly, and leads somewhere meaningful. Nothing destroys trust faster than presenting results without credible action commitments."},
+  program:{primary:{fw:"bab",why:"Program and tool rollouts fail most often because they lead with features, not pain. People don't care what the tool does — they care what problem it solves for them. Before-After-Bridge forces you to make the current pain vivid and real before introducing any solution."},alt:{fw:"abt",why:"ABT works when the rollout is driven by a specific failure or event that exposed the need — when there is a clear 'BUT something happened that made the old way untenable.'"},insight:"The Bridge (your program) only feels necessary if the Before feels genuinely uncomfortable. Most rollout presentations skip the Before entirely. When people feel genuinely seen in the Before, they lean into the After with you."},
+  okr:{primary:{fw:"why",why:"OKR launches fail when they feel like administrative exercises. The Golden Circle forces you to start with WHY these goals matter before presenting WHAT the goals are. When people understand the belief behind the objective, they bring judgment to it — not just compliance."},alt:{fw:"bab",why:"Before-After-Bridge works when the goal cycle represents a genuine transformation — when you need the team to feel the gap between where they are and where they need to be."},insight:"Goals without purpose are compliance. When you start with WHY — the belief about what this company is trying to become — the OKRs feel like expressions of that belief rather than assignments handed down."},
+  wins:{primary:{fw:"hero",why:"Team win stories fail when they are just achievement lists. The Hero's Arc honors the actual journey: where people started, what was hard, what they sacrificed, and what they became in the process."},alt:{fw:"mountain",why:"The Mountain works when the narrative is about progressive challenges — when the quarter had multiple setbacks overcome in sequence, building to a final summit moment."},insight:"Outcomes without struggle are just bragging. Struggle acknowledged and then celebrated is what builds culture. The most important part of any wins story is what it actually cost to get there — not just the result."},
+  change:{primary:{fw:"hero",why:"Difficult change stories are best served by the Hero's Arc because it makes space for the difficulty without minimizing it. The Ordeal beat lets you honor what is genuinely hard before showing what becomes possible through it."},alt:{fw:"abt",why:"ABT works when the change was triggered by a specific event — when there is a clear 'BUT this happened and now nothing can be the same.'"},insight:"The most common mistake in change communication is over-explaining the rationale and under-acknowledging the cost. People need to feel heard before they can be led forward."},
+  inspire:{primary:{fw:"hero",why:"Inspiration is best created through transformation stories — stories of someone who faced genuine difficulty and came out changed. The Hero's Arc creates emotional resonance through authentic struggle, not motivational language."},alt:{fw:"why",why:"Golden Circle works when inspiration needs to come from clarifying the deeper purpose — when the team needs to reconnect to WHY the work matters before they can feel motivated."},insight:"Motivational language without story lands as noise. The most inspiring thing you can do is tell a true story of someone who did a hard thing and what that made possible. The inspiration comes from the specificity, not the sentiment."},
+  custom:{primary:{fw:"scqa",why:"SCQA is a reliable default for any business communication. It establishes context, creates urgency, asks the natural question, and delivers the answer — in the sequence that executive audiences find most persuasive."},alt:{fw:"hero",why:"Hero's Arc is the most universally resonant structure for human connection. If your goal is to inspire, build trust, or create meaning rather than drive a specific decision — this is your framework."},insight:"When in doubt, choose the framework that matches your primary goal: SCQA for decisions and recommendations, Hero's Arc for inspiration and culture, Golden Circle for values and purpose, ABT for any situation with a clear complication."}
+};
+
+var goalMsgs = {approve:"Lead with the recommendation first, evidence second.",believe:"Lead with WHY before showing WHAT.",change:"They need to feel the gap before they can embrace the bridge.",act:"Make the ask explicit, specific, and time-bound.",trust:"Vulnerability and specificity will do more than polish.",celebrate:"Honor the struggle, not just the outcome.",understand:"Give them the story behind the decision, not just the decision."};
+
+// ═══ CANVAS RENDER ════════════════════════════════════════════════
+
+function renderCanvas(steps, fwKey) {
+  var def = fwDefs[fwKey];
+  var el = document.getElementById('cvSteps');
+  el.innerHTML = '';
+  document.getElementById('cvFwLbl').textContent = def.label;
+  steps.forEach(function(s, i) {
+    if (i > 0) { var d = document.createElement('div'); d.className = 'cv-div'; el.appendChild(d); }
+    var step = document.createElement('div');
+    step.className = 'cv-step';
+    var safeId = 'ta_' + i;
+    step.innerHTML =
+      '<div class="cs-l">'
+        + '<div class="cs-badge-row"><span class="cs-badge" style="background:' + s.bg + ';color:' + s.c + '">' + s.b + '</span><span class="cs-dot" id="dot_' + i + '"></span></div>'
+        + '<div class="cs-tip">' + s.tip + '</div>'
+        + '<div class="cs-wc" id="wc_' + i + '"></div>'
+      + '</div>'
+      + '<div class="cs-r">'
+        + '<textarea class="cs-ta" id="' + safeId + '" placeholder="' + s.ph.replace(/\n/g, '&#10;').replace(/"/g, '&quot;') + '" oninput="updateStep(' + i + ')"></textarea>'
+      + '</div>';
+    el.appendChild(step);
+  });
+  updateAllSteps();
+}
+
+function updateStep(i) {
+  var ta = document.getElementById('ta_' + i);
+  var dot = document.getElementById('dot_' + i);
+  var wc = document.getElementById('wc_' + i);
+  if (!ta) return;
+  var val = ta.value.trim();
+  var words = val ? val.split(/\s+/).length : 0;
+  var secs = Math.round(words / 2.5);
+  dot.className = 'cs-dot' + (val.length > 10 ? ' filled' : '');
+  wc.textContent = val.length > 0 ? words + ' words · ~' + formatTime(secs) : '';
+  checkTension();
+  livePreviewUpdate();
+}
+
+function formatTime(s) {
+  if (s < 60) return s + 's';
+  return Math.floor(s / 60) + 'm ' + (s % 60) + 's';
+}
+
+function updateAllSteps() {
+  for (var i = 0; i < 10; i++) {
+    var ta = document.getElementById('ta_' + i);
+    if (ta) updateStep(i);
+    else break;
+  }
+}
+
+function checkTension() {
+  var allText = '';
+  for (var i = 0; i < 10; i++) {
+    var ta = document.getElementById('ta_' + i);
+    if (ta) allText += ' ' + ta.value.toLowerCase();
+    else break;
+  }
+  var tensionWords = ['but','however','challenge','problem','difficult','fail','wrong','struggle','mistake','obstacle','doubt','fear','risk','threat','unexpected','complication','issue','crisis','hard','tough','loss','gap','tension','broke','failed'];
+  var hasTension = tensionWords.some(function(w) { return allText.includes(w); });
+  var tc = document.getElementById('tensionCheck');
+  var hasContent = allText.trim().length > 80;
+  tc.className = 'tension-check' + (hasContent && !hasTension ? ' visible' : '');
+}
+
+function switchFw(fwKey) {
+  renderCanvas(fwDefs[fwKey].steps, fwKey);
+}
+
+function updateAI() {
+  var val = (document.getElementById('cvAud').value || '').toLowerCase();
+  var panel = document.getElementById('aiPanel');
+  var key = null;
+  if (val.includes('exec') || val.includes('c-suite') || val.includes('ceo')) key = 'exec';
+  else if (val.includes('senior leader') || val.includes('slt') || val.includes('svp') || val.includes('vp')) key = 'slt';
+  else if (val.includes('manager')) key = 'managers';
+  else if (val.includes('all employee') || val.includes('all-hand') || val.includes('all hand') || val.includes('all staff')) key = 'allemployees';
+  else if (val.includes('emerging')) key = 'emerging';
+  else if (val.includes('board') || val.includes('investor')) key = 'board';
+  else if (val.includes('team') || val.includes('direct')) key = 'team';
+  if (!key) { panel.className = 'ai-panel'; return; }
+  var d = audienceData[key];
+  panel.className = 'ai-panel visible';
+  panel.style.background = d.bg;
+  panel.style.borderColor = d.bdr;
+  var tipsHtml = d.tips.map(function(t) { return '<li style="color:rgba(255,255,255,0.85);">' + t + '</li>'; }).join('');
+  panel.innerHTML =
+    '<div class="ai-grid">'
+    + '<div class="ai-col"><h4 style="color:' + d.col + '">👁 What they care about</h4><p>' + d.cares + '</p></div>'
+    + '<div class="ai-col"><h4 style="color:' + d.col + '">⚠️ What they\'re skeptical of</h4><p>' + d.skeptical + '</p></div>'
+    + '<div class="ai-col"><h4 style="color:' + d.col + '">🎯 How to adjust</h4><ul>' + tipsHtml + '</ul></div>'
+    + '</div>';
+}
+
+// ═══ RECIPE & FRAMEWORK LOADING ═══════════════════════════════════
+
+function loadRecipe(key) {
+  document.querySelectorAll('.recipe-card').forEach(function(c) { c.classList.remove('active'); });
+  document.querySelectorAll('.recipe-card').forEach(function(c) {
+    if (c.getAttribute('onclick') === "loadRecipe('" + key + "')") c.classList.add('active');
+  });
+  var r = recipeOverrides[key];
+  if (!r) return;
+  document.getElementById('cvFwSel').value = r.fw;
+  document.getElementById('cvBadge').textContent = r.badge;
+  if (r.title && !document.getElementById('cvTitle').value) document.getElementById('cvTitle').value = r.title;
+  if (r.purpose && !document.getElementById('cvPurpose').value) document.getElementById('cvPurpose').value = r.purpose;
+  var steps = r.steps ? r.steps : fwDefs[r.fw].steps;
+  renderCanvas(steps, r.fw);
+  document.getElementById('canvas').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function loadFwDirect(fw) {
+  document.getElementById('cvFwSel').value = fw;
+  document.getElementById('cvBadge').textContent = 'Custom Story — ' + fwDefs[fw].label;
+  renderCanvas(fwDefs[fw].steps, fw);
+  document.getElementById('canvas').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// ═══ WIZARD ═══════════════════════════════════════════════════════
+
+function buildRec() {
+  var sc = document.getElementById('wizS').value;
+  var au = document.getElementById('wizA').value;
+  var go = document.getElementById('wizG').value;
+  if (!sc || !au || !go) { alert('Please answer all three questions to get your recommendation.'); return; }
+  var rec = wizRecs[sc] || wizRecs['custom'];
+  var aud = audienceData[au];
+  var panel = document.getElementById('recPanel');
+  panel.className = 'rec-panel visible';
+  document.getElementById('recTitle').textContent = 'Recommendation: ' + (sc.charAt(0).toUpperCase() + sc.slice(1)) + ' → ' + aud.label;
+  document.getElementById('recSub').textContent = 'Goal: ' + (goalMsgs[go] || '');
+  document.getElementById('recInsight').textContent = rec.insight;
+  var fwNames = {scqa:'SCQA',hero:"Hero's Arc",abt:'And, But, Therefore',star:'STAR Method',why:'Golden Circle',bab:'Before-After-Bridge',mountain:'The Mountain',pixar:'Pixar Spine'};
+  var tipsHtml = aud.tips.map(function(t) { return '<li>' + t + '</li>'; }).join('');
+  document.getElementById('recCards').innerHTML =
+    '<div class="rec-card primary"><span class="rec-badge">⭐ Recommended</span><div class="rec-fw-name">' + fwNames[rec.primary.fw] + '</div><div class="rec-why">' + rec.primary.why + '</div><button class="rec-load-btn" onclick="loadRecipe(\'' + sc + '\')">Load This Recipe →</button></div>'
+    + '<div class="rec-card"><span class="rec-badge">Alternative</span><div class="rec-fw-name">' + fwNames[rec.alt.fw] + '</div><div class="rec-why">' + rec.alt.why + '</div><button class="rec-load-btn rec-alt-btn" onclick="loadFwDirect(\'' + rec.alt.fw + '\')">Load Alternative →</button></div>';
+  document.getElementById('recAud').innerHTML =
+    '<h4>🎯 Audience Intelligence: ' + aud.label + '</h4>'
+    + '<p><strong>They care about:</strong> ' + aud.cares + '</p>'
+    + '<p><strong>They are skeptical of:</strong> ' + aud.skeptical + '</p>'
+    + '<p style="margin-top:8px;"><strong>Adjust your story:</strong></p>'
+    + '<ul>' + tipsHtml + '</ul>';
+  panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+// ═══ STORY PREVIEW ════════════════════════════════════════════════
+
+var currentFwSteps = [];
+
+function livePreviewUpdate() { /* preview updates on Generate click */ }
+
+function generatePreview() {
+  var title = document.getElementById('cvTitle').value.trim();
+  var purpose = document.getElementById('cvPurpose').value.trim();
+  var aud = document.getElementById('cvAud').value.trim();
+  var logline = document.getElementById('cvLogline').value.trim();
+  var badge = document.getElementById('cvBadge').textContent;
+  var fw = document.getElementById('cvFwSel').value;
+  var def = fwDefs[fw];
+
+  // collect steps
+  var stepData = [];
+  for (var i = 0; i < 10; i++) {
+    var ta = document.getElementById('ta_' + i);
+    var badge_el = document.querySelector('#cvSteps .cv-step:nth-child(' + (i === 0 ? 1 : i * 2) + ') .cs-badge');
+    if (!ta) break;
+    // get badge label from DOM
+    var allBadges = document.querySelectorAll('#cvSteps .cs-badge');
+    var stepLabel = allBadges[i] ? allBadges[i].textContent : ('Step ' + (i + 1));
+    var stepColor = allBadges[i] ? allBadges[i].style.color : '#06065D';
+    var stepBg = allBadges[i] ? allBadges[i].style.background : 'rgba(6,6,93,0.1)';
+    if (ta.value.trim()) {
+      stepData.push({ label: stepLabel, text: ta.value.trim(), color: stepColor, bg: stepBg });
+    }
+  }
+
+  var hasContent = title || logline || stepData.length > 0;
+  var pvContent = document.getElementById('pvContent');
+
+  if (!hasContent) {
+    pvContent.innerHTML = '<div class="pv-empty">Your Story Canvas is empty. Fill in your title, logline, and story steps above, then click Generate Preview.</div>';
+    return;
+  }
+
+  // Calculate stats
+  var totalWords = 0;
+  stepData.forEach(function(s) { totalWords += s.text.split(/\s+/).length; });
+  if (logline) totalWords += logline.split(/\s+/).length;
+  var totalSecs = Math.round(totalWords / 2.5);
+
+  var metaHtml = '';
+  if (title || purpose || aud) {
+    metaHtml = '<div class="pv-meta-row">'
+      + (title ? '<div class="pv-meta-f"><div class="pv-meta-lbl">Story Title</div><div class="pv-meta-val">' + esc(title) + '</div></div>' : '')
+      + (aud ? '<div class="pv-meta-f"><div class="pv-meta-lbl">Audience</div><div class="pv-meta-val">' + esc(aud) + '</div></div>' : '')
+      + (purpose ? '<div class="pv-meta-f"><div class="pv-meta-lbl">Story Purpose</div><div class="pv-meta-val">' + esc(purpose) + '</div></div>' : '')
+      + '</div>';
+  }
+
+  var loglineHtml = logline
+    ? '<div class="pv-logline"><div class="pv-logline-lbl">Logline</div><div class="pv-logline-txt">' + esc(logline) + '</div></div>'
+    : '';
+
+  var sectionsHtml = stepData.map(function(s) {
+    return '<div class="pv-section">'
+      + '<div class="pv-sec-hdr" style="background:' + s.bg + '">'
+        + '<span class="pv-sec-badge" style="background:rgba(255,255,255,0.6);color:' + s.color + '">' + esc(s.label) + '</span>'
+      + '</div>'
+      + '<div class="pv-sec-body">' + esc(s.text) + '</div>'
+      + '</div>';
+  }).join('');
+
+  var statsHtml = '<div class="pv-stats">'
+    + '<div class="pv-stat"><div class="pv-stat-val">' + totalWords + '</div><div class="pv-stat-lbl">Total Words</div></div>'
+    + '<div class="pv-stat"><div class="pv-stat-val">' + formatTime(totalSecs) + '</div><div class="pv-stat-lbl">Est. Speaking Time</div></div>'
+    + '<div class="pv-stat"><div class="pv-stat-val">' + stepData.length + '</div><div class="pv-stat-lbl">Sections Complete</div></div>'
+    + '<div class="pv-stat"><div class="pv-stat-val">' + def.label.split(' ').slice(1).join(' ') + '</div><div class="pv-stat-lbl">Framework</div></div>'
+    + '</div>';
+
+  pvContent.innerHTML = '<div class="pv-story">' + metaHtml + loglineHtml + statsHtml + '<div class="pv-sections">' + sectionsHtml + '</div></div>';
+
+  document.getElementById('copyBtn').style.display = 'inline-block';
+  document.getElementById('printBtn').style.display = 'inline-block';
+  document.getElementById('preview').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function esc(t) {
+  return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');
+}
+
+function buildStoryText() {
+  var lines = [];
+  var title = document.getElementById('cvTitle').value.trim();
+  var aud = document.getElementById('cvAud').value.trim();
+  var purpose = document.getElementById('cvPurpose').value.trim();
+  var logline = document.getElementById('cvLogline').value.trim();
+  if (title) lines.push('STORY: ' + title);
+  if (aud) lines.push('AUDIENCE: ' + aud);
+  if (purpose) lines.push('PURPOSE: ' + purpose);
+  if (lines.length) lines.push('');
+  if (logline) { lines.push('LOGLINE'); lines.push(logline); lines.push(''); }
+  var allBadges = document.querySelectorAll('#cvSteps .cs-badge');
+  for (var i = 0; i < 10; i++) {
+    var ta = document.getElementById('ta_' + i);
+    if (!ta) break;
+    if (ta.value.trim()) {
+      var label = allBadges[i] ? allBadges[i].textContent : ('Step ' + (i + 1));
+      lines.push('[' + label.toUpperCase() + ']');
+      lines.push(ta.value.trim());
+      lines.push('');
+    }
+  }
+  return lines.join('\n');
+}
+
+function copyStory() {
+  var text = buildStoryText();
+  if (!text.trim()) { alert('Nothing to copy yet — fill in your Story Canvas first.'); return; }
+  // Show the fallback textarea — works in all iframe/sandbox contexts including Google Sites
+  var box = document.getElementById('copyFallback');
+  var ta = document.getElementById('copyFallbackTa');
+  ta.value = text;
+  box.style.display = 'block';
+  ta.focus();
+  ta.select();
+  // Also try clipboard API silently — if it works, great
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function() {
+        showCopySuccess('✅ Copied to clipboard!');
+        box.style.display = 'none';
+      }).catch(function() { /* fallback textarea already showing */ });
+    } else {
+      try { document.execCommand('copy'); showCopySuccess('✅ Copied! (Use Ctrl+A, Ctrl+C if not)'); } catch(e) {}
+    }
+  } catch(e) { /* fallback textarea already showing */ }
+}
+
+function showCopySuccess(msg) {
+  var el = document.getElementById('copySuccess');
+  el.textContent = msg || '✅ Copied to clipboard!';
+  el.className = 'copy-success visible';
+  setTimeout(function() { el.className = 'copy-success'; }, 3500);
+}
+
+function closeCopyFallback() {
+  document.getElementById('copyFallback').style.display = 'none';
+}
+
+function printPreview() {
+  var pvWrap = document.getElementById('preview');
+  var wnd = window.open('', '_blank', 'width=800,height=900');
+  wnd.document.write('<html><head><title>Story Preview</title>');
+  wnd.document.write('<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">');
+  wnd.document.write('<style>body{font-family:Inter,sans-serif;padding:40px;color:#2A2923;background:white;max-width:800px;margin:0 auto;} .pv-meta-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;padding:14px 16px;background:#f0e9de;border-radius:8px;margin-bottom:14px;} .pv-meta-lbl{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8a8070;margin-bottom:3px;} .pv-meta-val{font-size:13px;font-weight:600;} .pv-logline{padding:14px 16px;background:rgba(0,87,255,0.06);border-left:3px solid #0057FF;border-radius:4px;margin-bottom:14px;} .pv-logline-lbl{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#0057FF;margin-bottom:5px;} .pv-logline-txt{font-family:"Playfair Display",serif;font-style:italic;font-size:15px;line-height:1.6;} .pv-stats{display:flex;gap:20px;padding:12px 16px;background:#f0e9de;border-radius:8px;margin-bottom:14px;flex-wrap:wrap;} .pv-stat-val{font-size:18px;font-weight:700;color:#06065D;font-family:"Playfair Display",serif;} .pv-stat-lbl{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8a8070;} .pv-section{margin-bottom:12px;border:1px solid #e0d8cc;border-radius:8px;overflow:hidden;} .pv-sec-hdr{padding:8px 14px;} .pv-sec-badge{font-size:10px;font-weight:700;letter-spacing:.06em;padding:3px 9px;border-radius:100px;} .pv-sec-body{padding:12px 14px;font-size:13px;line-height:1.75;white-space:pre-wrap;} h1{font-family:"Playfair Display",serif;font-size:28px;font-weight:400;margin-bottom:20px;color:#06065D;}</style>');
+  wnd.document.write('</head><body>');
+  wnd.document.write('<h1>' + (document.getElementById('cvTitle').value || 'My Story') + '</h1>');
+  wnd.document.write(document.getElementById('pvContent').innerHTML);
+  wnd.document.write('</body></html>');
+  wnd.document.close();
+  wnd.focus();
+  setTimeout(function() { wnd.print(); }, 600);
+}
+
+// ═══ MODE TOGGLE ═════════════════════════════════════════════════
+
+function setMode(mode) {
+  // Update buttons
+  document.getElementById('modeBtnBuild').className = 'mode-btn' + (mode === 'build' ? ' active' : '');
+  document.getElementById('modeBtnLearn').className = 'mode-btn' + (mode === 'learn' ? ' active' : '');
+  document.getElementById('modeBtnPractice').className = 'mode-btn' + (mode === 'practice' ? ' active' : '');
+  // Show/hide sections
+  document.querySelectorAll('.mode-section').forEach(function(el) {
+    var isBuild = el.classList.contains('mode-build');
+    var isLearn = el.classList.contains('mode-learn');
+    var isPractice = el.classList.contains('mode-practice');
+    var show = (mode === 'build' && isBuild) || (mode === 'learn' && isLearn) || (mode === 'practice' && isPractice);
+    if (show) el.classList.remove('hidden');
+    else el.classList.add('hidden');
+  });
+  // Update nav items
+  document.querySelectorAll('.mode-nav-build').forEach(function(el) { el.style.display = mode === 'build' ? '' : 'none'; });
+  document.querySelectorAll('.mode-nav-learn').forEach(function(el) { el.style.display = mode === 'learn' ? '' : 'none'; });
+  document.querySelectorAll('.mode-nav-practice').forEach(function(el) { el.style.display = mode === 'practice' ? '' : 'none'; });
+  // Scroll to top of content
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ═══ PRACTICE STUDIO ══════════════════════════════════════════════
+
+var practicePrompts = [
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"A moment that permanently changed how you lead people"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"A project or initiative that failed completely — and what it revealed"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"A moment you saw your organization's values come to life unexpectedly"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"Why this work matters more than most people around you currently realize"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"Your 'why' — the real reason, beneath the job title, that you do this work"},
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"The feedback that stung but made you significantly better"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"A time everything fell apart and you had to rebuild from scratch"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"A time you had to make a difficult, values-based decision under real pressure"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"A specific moment when the future became clear to you — what you saw, and when"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"A moment you connected with someone you expected to disagree with"},
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"A time you had to make a critical decision without all the facts"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"The biggest professional risk you've ever taken"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"Someone who embodied what your organization stands for in a way you'll never forget"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"Why now is exactly the right moment for this change — not a year ago, not next year"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"When you finally understood what a customer, colleague, or employee actually needed"},
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"The mentor, manager, or stranger who changed your professional trajectory"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"A moment of serious doubt you pushed through — and what was on the other side"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"A customer or employee story that reminded you exactly why this work matters"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"A story about where this team or company is headed — and why it's worth the climb"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"A story that explains something essential about who you really are as a leader"},
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"When you realized you were fundamentally wrong about something important"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"A time the plan changed completely mid-execution and you had to adapt in real time"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"A moment of unexpected generosity or collaboration within your team"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"What you see that others haven't seen yet — and the story that made you see it"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"A time a stranger did something for you that you still think about"},
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"A decision you'd make differently today — and what that taught you"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"A time you failed someone on your team — and how you recovered the relationship"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"A time your organization's stated values and actual behavior were in conflict"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"A time you resisted change, were wrong, and what changed your mind"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"The story you'd tell someone who asked: 'What kind of leader do you want to be?'"},
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"The moment you realized leadership was different than you thought it would be"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"The hardest conversation you've ever had in your professional life"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"The story behind a belief you now hold about how to treat people at work"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"A moment where the old way of doing something clearly stopped being enough"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"A moment when you felt genuinely seen or understood at work — and what made it possible"},
+  {c:"🌟 Leadership & Growth", col:"#0057FF", bg:"rgba(0,87,255,0.1)", t:"A time you had to lead people through something you didn't fully understand yourself"},
+  {c:"💪 Challenge & Resilience", col:"#B627C6", bg:"rgba(182,39,198,0.1)", t:"When you received criticism that felt unfair but turned out to be right"},
+  {c:"🌱 Values & Culture", col:"#00b894", bg:"rgba(0,184,148,0.1)", t:"A time someone's integrity in a small moment revealed something large about their character"},
+  {c:"🔭 Vision & Change", col:"#06065D", bg:"rgba(6,6,93,0.1)", t:"The story of a small decision that turned out to have massive consequences"},
+  {c:"🤝 Connection & Trust", col:"#7E2EE9", bg:"rgba(126,46,233,0.1)", t:"A moment when you felt genuinely proud of someone on your team"}
+];
+
+var psTimerSecs = 180;
+var psTimerInterval = null;
+var psTimeLeft = 0;
+var psTimerTotal = 0;
+var psCurrentPrompt = null;
+var psSessionCount = 0;
+var psRunning = false;
+
+var scoreInsights = {
+  hook:[
+    {range:[1,2], h:"Hook needs work", p:"Your opening needs a specific detail or moment. Start in the middle of something happening — not with context-setting."},
+    {range:[3,3], h:"Decent opening", p:"Your hook establishes the scene. Push further — what's the most specific, unexpected, or vivid detail you could open with?"},
+    {range:[4,5], h:"Strong hook", p:"You opened with specificity. This is the skill that earns the next 60 seconds from any audience."}
+  ],
+  tension:[
+    {range:[1,2], h:"Tension is missing", p:"This is the most common gap. Find the moment something was actually uncertain, at risk, or hard. Without it, this is a report."},
+    {range:[3,3], h:"Some tension present", p:"There's a hint of conflict. Make it more explicit — name what was actually at stake if things went differently."},
+    {range:[4,5], h:"Tension is working", p:"You put something real at risk. This is what makes people lean in rather than check their phone."}
+  ],
+  spec:[
+    {range:[1,2], h:"Too general", p:"Replace any vague noun with a specific one. 'A meeting' becomes '9pm on a Wednesday.' 'A colleague' becomes their name."},
+    {range:[3,3], h:"Moderately specific", p:"You have some details. Find the one most important moment and make it hyper-specific — time, place, exact words said."},
+    {range:[4,5], h:"High specificity", p:"Specific details are doing the work here. This is what makes stories feel true rather than illustrative."}
+  ],
+  meaning:[
+    {range:[1,2], h:"Meaning is implicit", p:"State the lesson out loud. End with 'What this taught me was...' or 'The reason I'm telling you this is...' — never leave meaning implied."},
+    {range:[3,3], h:"Meaning is present but soft", p:"You gestured at the meaning. Make it explicit and direct — one clear sentence that hands the insight to the listener."},
+    {range:[4,5], h:"Meaning lands clearly", p:"You gave the audience the gift explicitly. This is what makes a story useful, not just interesting."}
+  ],
+  energy:[
+    {range:[1,2], h:"Low energy", p:"Find the moment that still makes you feel something. That emotional aliveness in you will transfer to your listener."},
+    {range:[3,3], h:"Moderate energy", p:"You're telling it correctly but not fully living in it. What detail, if you said it aloud, would make you feel the story again?"},
+    {range:[4,5], h:"High energy", p:"This has life in it. Whatever you did here — the level of presence, the specific detail, the honesty — do more of that."}
+  ]
+};
+
+function setTimer(secs, btn) {
+  psTimerSecs = secs;
+  document.querySelectorAll('.ps-tbn').forEach(function(b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+}
+
+function shufflePrompt() {
+  var idx = Math.floor(Math.random() * practicePrompts.length);
+  psCurrentPrompt = practicePrompts[idx];
+  var cat = document.getElementById('psPromptCat');
+  var txt = document.getElementById('psPromptTxt');
+  cat.textContent = psCurrentPrompt.c;
+  cat.style.background = psCurrentPrompt.bg;
+  cat.style.color = psCurrentPrompt.col;
+  txt.textContent = psCurrentPrompt.t;
+  document.getElementById('psStartBtn').disabled = false;
+  // Reset state for new prompt
+  if (!psRunning) {
+    document.getElementById('psWriteTa').value = '';
+    document.getElementById('psWriteTa').disabled = false;
+    document.getElementById('psTimerDisplay').textContent = formatPsTime(psTimerSecs);
+    document.getElementById('psTimerDisplay').className = 'ps-timer-display';
+    document.getElementById('psTimerFill').style.width = '100%';
+    document.getElementById('psScoreSection').className = 'ps-score-section';
+    document.getElementById('psResultPanel').className = 'ps-result-panel';
+    document.getElementById('psWriteWc').textContent = '';
+  }
+}
+
+function startPractice() {
+  if (!psCurrentPrompt) return;
+  if (psRunning) return;
+  psRunning = true;
+  psTimeLeft = psTimerSecs;
+  psTimerTotal = psTimerSecs;
+  var ta = document.getElementById('psWriteTa');
+  ta.value = '';
+  ta.disabled = false;
+  ta.focus();
+  document.getElementById('psStartBtn').disabled = true;
+  document.getElementById('psScoreSection').className = 'ps-score-section';
+  document.getElementById('psResultPanel').className = 'ps-result-panel';
+  psTimerInterval = setInterval(function() {
+    psTimeLeft--;
+    var pct = (psTimeLeft / psTimerTotal) * 100;
+    document.getElementById('psTimerFill').style.width = pct + '%';
+    document.getElementById('psTimerDisplay').textContent = formatPsTime(psTimeLeft);
+    if (psTimeLeft <= 10) document.getElementById('psTimerDisplay').className = 'ps-timer-display urgent';
+    if (psTimeLeft <= 0) {
+      clearInterval(psTimerInterval);
+      psRunning = false;
+      document.getElementById('psTimerDisplay').textContent = "Done!";
+      document.getElementById('psTimerDisplay').className = 'ps-timer-display';
+      ta.disabled = true;
+      document.getElementById('psScoreSection').className = 'ps-score-section visible';
+      // Reset sliders
+      ['Hook','Tension','Spec','Meaning','Energy'].forEach(function(k) {
+        document.getElementById('sl'+k).value = 3;
+        document.getElementById('v'+k).textContent = 3;
+      });
+    }
+  }, 1000);
+}
+
+function formatPsTime(s) {
+  if (s <= 0) return "0:00";
+  var m = Math.floor(s / 60), sec = s % 60;
+  return m + ':' + (sec < 10 ? '0' : '') + sec;
+}
+
+function updatePsWc() {
+  var val = document.getElementById('psWriteTa').value.trim();
+  var words = val ? val.split(/\s+/).length : 0;
+  document.getElementById('psWriteWc').textContent = words > 0 ? words + ' words' : '';
+}
+
+function submitScore() {
+  var scores = {
+    hook: parseInt(document.getElementById('slHook').value),
+    tension: parseInt(document.getElementById('slTension').value),
+    spec: parseInt(document.getElementById('slSpec').value),
+    meaning: parseInt(document.getElementById('slMeaning').value),
+    energy: parseInt(document.getElementById('slEnergy').value)
+  };
+  var total = scores.hook + scores.tension + scores.spec + scores.meaning + scores.energy;
+  var max = 25;
+  var pct = Math.round((total / max) * 100);
+
+  // Score ring color
+  var ring = document.getElementById('psScoreRing');
+  var ringColor = pct >= 80 ? '#54FA77' : pct >= 60 ? '#0057FF' : pct >= 40 ? '#f39c12' : '#e74c3c';
+  ring.style.borderColor = ringColor;
+  ring.style.color = ringColor;
+  ring.textContent = pct + '%';
+
+  // Score message
+  var msgEl = document.getElementById('psScoreMsg');
+  var grade, sub;
+  if (pct >= 80) { grade = "Strong draft"; sub = "Most elements are working. The specificity and tension are your primary assets — keep strengthening those."; }
+  else if (pct >= 60) { grade = "Solid foundation"; sub = "You have the structure. Your lowest-scored dimension is where the next breakthrough lives — focus there in your next attempt."; }
+  else if (pct >= 40) { grade = "Rough draft — good start"; sub = "Rough drafts exist to be revised. Look at your lowest score and ask: what one specific detail would strengthen that dimension?"; }
+  else { grade = "Early sketch"; sub = "This is what early practice looks like. The discipline of starting is the skill. Review the feedback below and try again."; }
+  msgEl.innerHTML = '<strong>' + grade + ' — ' + total + '/' + max + '</strong>' + sub;
+
+  // Dimension insights
+  var dims = [
+    {key:'hook', label:'Hook', val:scores.hook},
+    {key:'tension', label:'Tension', val:scores.tension},
+    {key:'spec', label:'Specificity', val:scores.spec},
+    {key:'meaning', label:'Meaning', val:scores.meaning},
+    {key:'energy', label:'Energy', val:scores.energy}
+  ];
+  var insightsHtml = dims.map(function(d) {
+    var insight = scoreInsights[d.key].find(function(i) { return d.val >= i.range[0] && d.val <= i.range[1]; });
+    var barColor = d.val >= 4 ? '#54FA77' : d.val === 3 ? '#0057FF' : '#e74c3c';
+    return '<div class="ps-insight-card" style="border-left:3px solid ' + barColor + '"><h5>' + d.label + ': ' + d.val + '/5 — ' + insight.h + '</h5><p>' + insight.p + '</p></div>';
+  }).join('');
+  document.getElementById('psInsights').innerHTML = insightsHtml;
+
+  // Streak
+  psSessionCount++;
+  document.getElementById('psStreakNum').textContent = psSessionCount;
+  document.getElementById('psStreakSub').textContent = psSessionCount === 1 ? 'First story done — well done' : psSessionCount + ' stories. The muscle is building.';
+  var dots = '';
+  for (var i = 0; i < Math.min(psSessionCount, 10); i++) dots += '<div class="ps-sdot done"></div>';
+  for (var j = psSessionCount; j < 10; j++) dots += '<div class="ps-sdot"></div>';
+  document.getElementById('psStreakDots').innerHTML = dots;
+
+  document.getElementById('psResultPanel').className = 'ps-result-panel visible';
+  document.getElementById('psAiWrap').className = 'ps-ai-prompt-wrap';
+}
+
+function generatePracticePrompt() {
+  var draft = document.getElementById('psWriteTa').value.trim();
+  var prompt = document.getElementById('psPromptTxt').textContent;
+  var scores = {
+    hook: document.getElementById('slHook').value,
+    tension: document.getElementById('slTension').value,
+    spec: document.getElementById('slSpec').value,
+    meaning: document.getElementById('slMeaning').value,
+    energy: document.getElementById('slEnergy').value
+  };
+  var lines = [
+    'You are a leadership storytelling coach. A leader has just completed a timed practice story draft and self-scored it.',
+    '',
+    'THE PRACTICE PROMPT THEY WERE GIVEN:',
+    '"' + prompt + '"',
+    '',
+    'THEIR DRAFT:',
+    draft || '[No draft text provided]',
+    '',
+    'THEIR SELF-SCORES (1=low, 5=high):',
+    '• Hook (opening specificity): ' + scores.hook + '/5',
+    '• Tension (conflict present): ' + scores.tension + '/5',
+    '• Specificity (real details): ' + scores.spec + '/5',
+    '• Meaning (so-what explicit): ' + scores.meaning + '/5',
+    '• Energy (listener lean-in): ' + scores.energy + '/5',
+    '',
+    'COACHING BRIEF:',
+    'Give brief, targeted feedback — this is a practice sketch, not a final draft. Be direct and specific.',
+    '',
+    '1. WHAT IS WORKING: Name the one strongest element in the draft. Be specific about what the writer did well.',
+    '',
+    '2. LOWEST SCORE FIRST: Address their lowest self-score dimension. Give one concrete, specific suggestion for how to strengthen it — not a principle, a specific rewrite or addition.',
+    '',
+    '3. ONE REWRITE: Take the opening sentence and rewrite it to be more specific and immediate. Show them what a stronger hook looks like using details already present in their draft.',
+    '',
+    '4. FOR NEXT TIME: Give them one constraint or challenge for their next practice attempt with this same prompt. Example: "Write it again but in 90 seconds." or "This time, start with the exact words someone said to you." Keep it specific and achievable.',
+    '',
+    'Keep the total response under 300 words. This is coaching feedback for a practice sketch — calibrate your directness accordingly.'
+  ];
+  document.getElementById('psAiTa').value = lines.join('\n');
+  document.getElementById('psAiWrap').className = 'ps-ai-prompt-wrap visible';
+  document.getElementById('psAiTa').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function copyPsPrompt() {
+  var ta = document.getElementById('psAiTa');
+  ta.select();
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(ta.value);
+    } else {
+      document.execCommand('copy');
+    }
+  } catch(e) {}
+}
+
+function nextPractice() {
+  psRunning = false;
+  clearInterval(psTimerInterval);
+  document.getElementById('psWriteTa').value = '';
+  document.getElementById('psWriteTa').disabled = false;
+  document.getElementById('psTimerDisplay').textContent = formatPsTime(psTimerSecs);
+  document.getElementById('psTimerDisplay').className = 'ps-timer-display';
+  document.getElementById('psTimerFill').style.width = '100%';
+  document.getElementById('psScoreSection').className = 'ps-score-section';
+  document.getElementById('psResultPanel').className = 'ps-result-panel';
+  document.getElementById('psWriteWc').textContent = '';
+  shufflePrompt();
+  document.getElementById('practice').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// ═══ PREFLIGHT ════════════════════════════════════════════════════
+
+var pfItems = [
+  "There is a real, specific person (not just a concept) at the center of my story",
+  "There is genuine tension or conflict — something was actually at risk or uncertain",
+  "The stakes are clear — I can state what would have been lost if things went differently",
+  "The meaning is explicit — I state the 'so what' for this audience out loud, not just imply it",
+  "This story is relevant to THIS specific audience and moment — not a generic version",
+  "My opening line is specific and drops me into the middle of something — not context or preamble",
+  "I am not the uncomplicated hero — I show doubt, error, or vulnerability somewhere",
+  "I know exactly where I will pause for effect in the delivery",
+  "I have timed this story and know which version (90s / 3min / 7min) I am telling",
+  "The ending echoes or connects back to the opening — the loop is closed"
+];
+var pfState = {};
+
+function renderPF() {
+  var g = document.getElementById('pfGrid'); g.innerHTML = '';
+  pfItems.forEach(function(item, i) {
+    if (!pfState[i]) pfState[i] = false;
+    var el = document.createElement('div');
+    el.className = 'pf-item' + (pfState[i] ? ' checked' : '');
+    el.onclick = function() { pfState[i] = !pfState[i]; renderPF(); };
+    el.innerHTML = '<div class="pf-cb"><span class="pf-ck">✓</span></div><div class="pf-tx">' + item + '</div>';
+    g.appendChild(el);
+  });
+  var checked = Object.values(pfState).filter(Boolean).length;
+  var res = document.getElementById('pfResult');
+  if (checked === pfItems.length) { res.className = 'pf-result ready'; res.textContent = '✅ Your story is ready. Every element is in place. Go tell it with conviction.'; }
+  else if (checked >= 7) { res.className = 'pf-result partial'; res.textContent = '⚡ Almost there — ' + (pfItems.length - checked) + ' item(s) remaining. Address these before a high-stakes telling.'; }
+  else { res.className = 'pf-result'; res.textContent = checked + ' of ' + pfItems.length + ' complete. Each item you check strengthens your story.'; }
+}
+renderPF();
+
+// ═══ AI STORY COACH ══════════════════════════════════════════════
+
+var coachFrameworkData = {
+  scqa:{
+    name:"SCQA (Situation-Complication-Question-Answer)",
+    watchFor:"The most common SCQA failure is a weak Complication — without it, the Answer sounds like a preference rather than a necessity. Also watch for the Answer being buried at the end instead of stated upfront.",
+    checks:[
+      "Is the Situation genuinely shared context — something the audience already knows and agrees with?",
+      "Does the Complication create real urgency, or does it just describe a problem without stakes?",
+      "Does the Question feel inevitable — like it was already in the room before you walked in?",
+      "Is the Answer stated directly and upfront, before the supporting evidence?"
+    ],
+    tips:[
+      {h:"The Complication is your strongest lever",b:"Most SCQA stories are remembered or forgotten based on the quality of the Complication. If it doesn't create urgency, nothing that follows lands with force. Ask: what happens if we do nothing?"},
+      {h:"Answer first, always",b:"Executive audiences are trained to look for the recommendation. If they have to wait until the end, they're not listening to your reasoning — they're waiting for the punchline. State your answer in the first 60 seconds."},
+      {h:"The Question bridges logic and emotion",b:"The Question is often skipped, but it's where the audience becomes a participant. State the question they're already silently asking. It creates readiness to receive your answer."},
+      {h:"Test your Situation",b:"Ask a colleague who wasn't in the room: 'Does this Situation feel like something you already knew?' If they say no, it's not a Situation — it's an argument. Shared context has to be genuinely shared."}
+    ]
+  },
+  hero:{
+    name:"Hero's Arc",
+    watchFor:"Hero's Arc stories most often fail at the Ordeal — leaders minimize the difficulty or skip to the resolution too quickly. The depth of the struggle determines how meaningful the transformation feels. Also watch for positioning yourself as the uncomplicated hero rather than the guide.",
+    checks:[
+      "Is the Ordinary World vivid enough that the disruption feels like a genuine break from it?",
+      "Does the Ordeal reveal something that was genuinely hard, uncertain, or costly?",
+      "Is there a specific moment of transformation — not just an outcome, but an internal shift?",
+      "Does the Return gift the audience something useful for their own journey — not just a summary of what happened?"
+    ],
+    tips:[
+      {h:"You are Gandalf, not Frodo",b:"The most powerful Hero's Arc stories position the audience as the hero and the leader as the guide. Your transformation exists to serve their growth, not to showcase your achievement."},
+      {h:"The Ordeal is the story",b:"Everything before the Ordeal is setup. Everything after is landing. Leaders who rush the Ordeal are leaving the most valuable content on the floor. Spend 40% of your story here."},
+      {h:"Transformation is internal",b:"'We hit the target' is an outcome. 'I realized I had been leading through fear instead of belief' is a transformation. The external result matters less than what changed inside the person."},
+      {h:"Start in the middle",b:"Begin at the moment of disruption — not the backstory. You can add context after the hook. Start with the moment the normal world stopped being enough."}
+    ]
+  },
+  abt:{
+    name:"And, But, Therefore (ABT)",
+    watchFor:"ABT stories fail when the BUT is weak or vague. 'But we had some challenges' is not a BUT — it's an acknowledgment. The BUT should be a specific disruption that made the old state untenable. Also watch for a THEREFORE that doesn't follow causally from the BUT.",
+    checks:[
+      "Does the AND establish enough positive context that the BUT creates genuine contrast?",
+      "Is the BUT specific and disruptive enough to justify everything that follows?",
+      "Does the THEREFORE flow causally from the BUT, or does it feel like a separate idea?",
+      "Is the THEREFORE a commitment, not just an observation?"
+    ],
+    tips:[
+      {h:"The BUT is the most important word",b:"Everything before the BUT is setup. The BUT is where the story actually begins. It should create a small shock — the sense that something that was working has stopped working."},
+      {h:"Stack your AND beats",b:"The longer and more stable your AND section, the more powerful your BUT becomes. The AND creates the world. The BUT breaks it. A world broken in 10 seconds feels less significant than one built over 30."},
+      {h:"THEREFORE is a commitment, not a conclusion",b:"The weakest THEREFOREs are passive: 'Therefore we need to think about this.' The strongest are active commitments: 'Therefore we are doing X by Y date, owned by Z.'"},
+      {h:"Test the causality",b:"Ask: does the THEREFORE follow directly and inevitably from the BUT? If someone could ask 'why does that follow?', your logic chain needs tightening."}
+    ]
+  },
+  star:{
+    name:"STAR Method (Situation-Task-Action-Result)",
+    watchFor:"STAR stories most often fail by ending at the Result without the meaning. A result is just an outcome — it becomes a story when you state what it taught you or what it means for the audience. Also watch for the Action section being too vague.",
+    checks:[
+      "Is the Situation specific enough to feel like a real moment, not a generic description?",
+      "Is the Task clearly yours — not the team's — so your specific contribution is visible?",
+      "Are the Actions specific decisions and choices, not just a list of activities?",
+      "Does the Result include a meaning or lesson, not just a metric?"
+    ],
+    tips:[
+      {h:"Specificity is everything in STAR",b:"'Last March, during our Q1 planning cycle' hits differently than 'a while ago.' STAR lives or dies on specificity. Time, place, and exact numbers make the story credible and vivid."},
+      {h:"The Result is the setup for the meaning",b:"Your Result should be followed by: 'And what this taught me was...' Without the meaning, STAR is a performance review, not a story. The meaning is the gift."},
+      {h:"I vs. We — choose deliberately",b:"'We delivered the project' shares credit. 'I made the call to cut scope' shows judgment. Use 'I' when demonstrating your specific contribution; 'We' when the team achievement is the point."},
+      {h:"The Action section should reveal character",b:"Don't list activities — reveal decisions. What did you choose when you had options? What did you sacrifice? What did you risk? That's the Action that creates a story."}
+    ]
+  },
+  why:{
+    name:"Golden Circle (WHY-HOW-WHAT)",
+    watchFor:"Golden Circle stories almost always fail at the WHY — it sounds corporate ('to create value for stakeholders') rather than genuinely personal. The WHY should be a belief about people or the world that your audience can feel, not a mission statement they can skip.",
+    checks:[
+      "Does the WHY sound like a personal belief, or does it sound like a corporate mission statement?",
+      "Would someone who heard the WHY be able to predict the HOW — does it follow naturally?",
+      "Does the WHAT feel like evidence of the belief, or does it feel like a list of things you did?",
+      "Is the WHY specific enough that a different organization couldn't use the exact same words?"
+    ],
+    tips:[
+      {h:"The WHY should be uncomfortable to say",b:"If your WHY feels safe and polished, it's probably not your real WHY. The real WHY is usually the thing you believe that not everyone agrees with, that you'd defend under pressure."},
+      {h:"Test your WHY with 'so that'",b:"Keep asking 'so that...' until you can't go further. 'We build learning platforms... so that... employees can develop skills... so that... they can do meaningful work... so that... they can live full lives.' That last one is often the real WHY."},
+      {h:"The HOW is your values in action",b:"The HOW is not your process — it is your character. What do you prioritize when things conflict? How do you treat people when it's hard? Those are HOWs worth stating."},
+      {h:"WHAT grounds the belief",b:"The WHAT is where the WHY becomes real. Without it, the WHY is just words. With it, the WHY becomes a claim that can be tested and trusted."}
+    ]
+  },
+  bab:{
+    name:"Before-After-Bridge",
+    watchFor:"Before-After-Bridge fails most often when the Before is described from the organization's perspective rather than the audience's lived experience. If the Before doesn't make the audience feel the pain, the Bridge doesn't feel necessary. Also watch for an After that's too abstract to be believable.",
+    checks:[
+      "Is the Before described in the audience's language — using words they would actually use about their own experience?",
+      "Is the After specific and concrete enough that people can see themselves in it?",
+      "Is the Bridge the minimum necessary to cross — or is it a full project plan?",
+      "Does the After feel like relief, or does it feel like a sales pitch?"
+    ],
+    tips:[
+      {h:"The Before must create discomfort",b:"If the audience doesn't feel the Before, they don't need the Bridge. The Before should make people nod uncomfortably — recognizing their own frustration in your description."},
+      {h:"Use their exact words",b:"If you've done listening sessions, manager surveys, or had any conversations about this, quote them directly in the Before. 'What I heard from managers was: I spend two hours every week...' is vastly more powerful than paraphrasing."},
+      {h:"The After is a felt state, not a feature list",b:"Don't describe what the tool does in the After — describe how work feels. 'You spend 20 minutes instead of two hours' is an After. 'You'll have access to a robust feature set' is a brochure."},
+      {h:"The Bridge should feel inevitable",b:"If the Before and After are vivid enough, the Bridge should feel like the only logical path between them. If people are asking 'why that solution?', the Before or After needs more work."}
+    ]
+  },
+  mountain:{
+    name:"The Mountain",
+    watchFor:"The Mountain fails when the summit moment isn't distinct — when the tension builds but never reaches a single peak moment of maximum stakes. Also watch for descending too quickly — the resolution should have room to breathe.",
+    checks:[
+      "Is there a clear, single summit moment — one point of maximum tension and stakes?",
+      "Does the climb have progressive escalation — each obstacle harder than the last?",
+      "Is the descent paced slowly enough that the audience can feel the release of tension?",
+      "Does the View offer a genuine insight that couldn't have been seen from below?"
+    ],
+    tips:[
+      {h:"Stack your obstacles",b:"The climb should feel like increasing altitude. Each complication should be harder than the last. If they're all equal weight, the story plateaus instead of building."},
+      {h:"The summit should stop time",b:"The summit moment should be slowed down — be the most specific, most sensory, most present part of the story. This is where the audience holds their breath."},
+      {h:"The View earns its altitude",b:"The insight at the end only lands if the climb was genuinely hard. The harder the climb, the more valuable the perspective. Don't use the Mountain for low-stakes stories."},
+      {h:"Name the moment",b:"The summit works best when it's a specific moment with a specific decision. 'At 2am on the night before the board presentation, I finally understood what the real problem was.'"}
+    ]
+  },
+  pixar:{
+    name:"Pixar Spine",
+    watchFor:"The Pixar Spine fails most often at 'Until One Day' — the disruption is too vague or too gradual. Pixar's power comes from a single, specific moment that breaks the pattern. Also watch for the 'Because of That' chain being too short — the chain of consequences is where causality and tension live.",
+    checks:[
+      "Is 'Once Upon a Time' specific enough to make us care about the character immediately?",
+      "Does 'Until One Day' identify a single, specific moment of disruption — not a gradual drift?",
+      "Does the 'Because of That' chain build causally — each beat following logically from the last?",
+      "Does 'Ever Since Then' transform the story from a past event into a present truth for the audience?"
+    ],
+    tips:[
+      {h:"'Until One Day' is everything",b:"The entire power of the Pixar Spine rests on this beat. It should be a specific moment — a date, a conversation, a decision — that made the old 'Every Day' permanently unavailable."},
+      {h:"Stack your 'Because of That' beats",b:"Pixar often uses 3-4 consecutive 'Because of That' beats before arriving at 'Until Finally.' Each one tightens the causal chain and raises the stakes. Don't shortcut to the resolution."},
+      {h:"'Ever Since Then' is not a summary",b:"The last beat should change the present tense — it should make something true now that wasn't true before the story happened. It's a gift to the audience, not a recap."},
+      {h:"'Every Day' creates contrast",b:"The longer and more comfortable your 'Every Day,' the more disruptive your 'Until One Day' becomes. Give the audience time to settle into the normal world before breaking it."}
+    ]
+  }
+};
+
+var coachAudienceAddons = {
+  exec:"Your audience is executive-level. The AI should specifically check whether the story earns its emotional beats with business evidence, whether the recommendation is stated before the reasoning, and whether the ask is explicit and time-bound.",
+  slt:"Your audience is senior leadership. The AI should check whether the story acknowledges operational complexity, gives leaders language to cascade with their own teams, and makes cross-functional alignment explicit.",
+  managers:"Your audience is people managers. The AI should check whether the story leads with the employee experience before the business case, gives concrete language for difficult conversations, and acknowledges the reality of their workload.",
+  allemployees:"Your audience is all employees. The AI should specifically check for corporate speak, test whether the vulnerability feels genuine rather than performed, and ensure the 'what happens next' is crystal clear and specific.",
+  team:"Your audience is a direct team. The AI should check for the specificity of recognition (are actual people and moments named?), whether the leader's own uncertainty is acknowledged honestly, and whether the meaning speaks to each person's individual contribution.",
+  emerging:"Your audience is emerging leaders. The AI should prioritize the learning arc — ensure failures are acknowledged more prominently than successes, that the lesson is explicit rather than implied, and that the story invites reflection rather than just delivering a conclusion.",
+  board:"Your audience is a board or investors. The AI should check that risks are acknowledged proactively, that numbers are precise rather than approximate, and that the narrative makes the outcome feel inevitable rather than lucky."
+};
+
+function generateCoachPrompt() {
+  var title = document.getElementById('cvTitle').value.trim();
+  var aud = document.getElementById('cvAud').value.trim();
+  var purpose = document.getElementById('cvPurpose').value.trim();
+  var logline = document.getElementById('cvLogline').value.trim();
+  var fw = document.getElementById('cvFwSel').value;
+  var fwInfo = coachFrameworkData[fw] || coachFrameworkData['scqa'];
+
+  // Collect draft content
+  var draftLines = [];
+  var allBadges = document.querySelectorAll('#cvSteps .cs-badge');
+  var hasContent = false;
+  for (var i = 0; i < 10; i++) {
+    var ta = document.getElementById('ta_' + i);
+    if (!ta) break;
+    if (ta.value.trim()) {
+      hasContent = true;
+      var label = allBadges[i] ? allBadges[i].textContent : ('Step ' + (i + 1));
+      draftLines.push('[' + label.toUpperCase() + ']');
+      draftLines.push(ta.value.trim());
+      draftLines.push('');
+    }
+  }
+
+  if (!hasContent && !title) {
+    document.getElementById('coachOutput').className = 'coach-output';
+    document.getElementById('coachEmpty').style.display = 'block';
+    return;
+  }
+  document.getElementById('coachEmpty').style.display = 'none';
+
+  // Detect audience key from free text field
+  var audLower = aud.toLowerCase();
+  var audKey = null;
+  if (audLower.includes('exec') || audLower.includes('c-suite') || audLower.includes('ceo')) audKey = 'exec';
+  else if (audLower.includes('senior leader') || audLower.includes('slt') || audLower.includes('vp') || audLower.includes('svp')) audKey = 'slt';
+  else if (audLower.includes('manager')) audKey = 'managers';
+  else if (audLower.includes('all employee') || audLower.includes('all-hand') || audLower.includes('all staff')) audKey = 'allemployees';
+  else if (audLower.includes('emerging')) audKey = 'emerging';
+  else if (audLower.includes('board') || audLower.includes('investor')) audKey = 'board';
+  else if (audLower.includes('team') || audLower.includes('direct')) audKey = 'team';
+  var audAddon = audKey ? coachAudienceAddons[audKey] : '';
+
+  // Build the checks section
+  var checksText = fwInfo.checks.map(function(c, i) { return (i+1) + '. ' + c; }).join('\n');
+
+  // Build full prompt
+  var prompt = [];
+  prompt.push('You are an expert leadership storytelling coach with deep experience in narrative structure, executive communication, and organizational culture change.');
+  prompt.push('');
+  prompt.push('A leader has drafted a story using the ' + fwInfo.name + ' framework. Your job is to give them specific, honest, actionable coaching feedback — not generic encouragement.');
+  prompt.push('');
+  if (title) prompt.push('STORY TITLE: ' + title);
+  if (aud) prompt.push('INTENDED AUDIENCE: ' + aud);
+  if (purpose) prompt.push('STORY PURPOSE: ' + purpose);
+  if (logline) { prompt.push('LOGLINE: ' + logline); }
+  prompt.push('');
+  prompt.push('━━━ THE DRAFT ━━━');
+  prompt.push('');
+  if (draftLines.length) {
+    prompt.push(draftLines.join('\n'));
+  } else {
+    prompt.push('[The leader has not yet drafted the story steps — provide coaching on structure and approach based on the title and purpose above.]');
+  }
+  prompt.push('');
+  prompt.push('━━━ YOUR COACHING BRIEF ━━━');
+  prompt.push('');
+  prompt.push('Please evaluate this draft against the following framework-specific criteria for ' + fwInfo.name + ':');
+  prompt.push('');
+  prompt.push(checksText);
+  prompt.push('');
+  prompt.push('KNOWN FAILURE MODES TO CHECK FOR:');
+  prompt.push(fwInfo.watchFor);
+  prompt.push('');
+  if (audAddon) {
+    prompt.push('AUDIENCE-SPECIFIC GUIDANCE:');
+    prompt.push(audAddon);
+    prompt.push('');
+  }
+  prompt.push('━━━ FORMAT FOR YOUR RESPONSE ━━━');
+  prompt.push('');
+  prompt.push('1. OVERALL ASSESSMENT (2-3 sentences): What is working well and what is the single most important thing to strengthen?');
+  prompt.push('');
+  prompt.push('2. FRAMEWORK ANALYSIS: Go through each beat of the ' + fwInfo.name + ' and give specific feedback on what lands and what needs work. Be direct — tell me if a section is weak.');
+  prompt.push('');
+  prompt.push('3. THE TENSION CHECK: Does this story have genuine conflict? Is something actually at risk or uncertain? If not, tell me specifically where tension is missing and suggest how to introduce it.');
+  prompt.push('');
+  prompt.push('4. THE MEANING CHECK: Is the "so what" for this specific audience explicit and earned? If the meaning is implied rather than stated, rewrite the closing line to make it explicit.');
+  prompt.push('');
+  prompt.push('5. ONE REWRITE SUGGESTION: Choose the single weakest section and rewrite it to show me what a stronger version could look like. Label it clearly as a suggestion, not a replacement.');
+  prompt.push('');
+  prompt.push('6. THREE SPECIFIC QUESTIONS: Give me three questions I should answer before my next draft. Make them specific to my story — not generic storytelling questions.');
+  prompt.push('');
+  prompt.push('Be honest, be specific, and prioritize substance over encouragement. I can handle direct feedback — I need it to tell this story well.');
+
+  var fullPrompt = prompt.join('\n');
+
+  // Populate UI
+  document.getElementById('coachPromptTa').value = fullPrompt;
+
+  // Insight panel
+  var insightTxt = '<strong>Framework:</strong> ' + fwInfo.name + '<br><br>' + fwInfo.watchFor;
+  document.getElementById('coachInsightTxt').innerHTML = insightTxt;
+  var checksHtml = fwInfo.checks.map(function(c) {
+    return '<div style="display:flex;gap:10px;align-items:flex-start;padding:10px 12px;background:var(--cream2);border-radius:7px;border:1px solid var(--border2);">'
+      + '<span style="color:var(--blue);font-weight:700;flex-shrink:0;margin-top:1px;">→</span>'
+      + '<span style="font-size:12px;color:var(--ink2);line-height:1.6;">' + c + '</span>'
+      + '</div>';
+  }).join('');
+  document.getElementById('coachInsightChecks').innerHTML = checksHtml;
+
+  // Tips panel
+  var tipsHtml = fwInfo.tips.map(function(t) {
+    return '<div class="coach-tip"><h5>' + t.h + '</h5><p>' + t.b + '</p></div>';
+  }).join('');
+  document.getElementById('coachTipsGrid').innerHTML = tipsHtml;
+
+  document.getElementById('coachOutput').className = 'coach-output visible';
+  document.getElementById('coach').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function switchCoachTab(tab, el) {
+  document.querySelectorAll('.coach-tab').forEach(function(t) { t.classList.remove('active'); });
+  document.querySelectorAll('.coach-panel').forEach(function(p) { p.classList.remove('active'); });
+  el.classList.add('active');
+  document.getElementById('coachPanel' + tab.charAt(0).toUpperCase() + tab.slice(1)).classList.add('active');
+}
+
+function copyCoachPrompt() {
+  var ta = document.getElementById('coachPromptTa');
+  var btn = document.getElementById('coachCopyBtn');
+  ta.select();
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(ta.value).then(function() {
+        btn.textContent = '✅ Copied!';
+        btn.className = 'coach-copy-btn copied';
+        setTimeout(function() { btn.textContent = '📋 Copy Full Prompt'; btn.className = 'coach-copy-btn'; }, 3000);
+      }).catch(function() { document.execCommand('copy'); flashCopied(btn); });
+    } else {
+      document.execCommand('copy');
+      flashCopied(btn);
+    }
+  } catch(e) { flashCopied(btn); }
+}
+
+function flashCopied(btn) {
+  btn.textContent = '✅ Selected — Ctrl+C / Cmd+C';
+  btn.className = 'coach-copy-btn copied';
+  setTimeout(function() { btn.textContent = '📋 Copy Full Prompt'; btn.className = 'coach-copy-btn'; }, 4000);
+}
+
+function cycleTag(el) {
+  var curr = el.textContent.replace('Framework: ', '');
+  var idx = fwLabels.indexOf(curr);
+  el.textContent = 'Framework: ' + fwLabels[(idx + 1) % fwLabels.length];
+}
+
+function clearCanvas() {
+  if (!confirm('Clear all Story Canvas content?')) return;
+  document.querySelectorAll('.cs-ta').forEach(function(t) { t.value = ''; });
+  ['cvTitle','cvPurpose','cvAud','cvLogline'].forEach(function(id) { var el = document.getElementById(id); if (el) el.value = ''; });
+  document.getElementById('cvBadge').textContent = 'Canvas cleared — select a recipe or framework to begin';
+  document.getElementById('aiPanel').className = 'ai-panel';
+  document.getElementById('tensionCheck').className = 'tension-check';
+  document.getElementById('pvContent').innerHTML = '<div class="pv-empty">Fill in your Story Canvas above, then click "Generate Preview" to see your compiled story here — ready to copy into any document or presentation.</div>';
+  document.getElementById('copyBtn').style.display = 'none';
+  document.getElementById('printBtn').style.display = 'none';
+  updateAllSteps();
+}
+
+// Init
+renderCanvas(fwDefs['scqa'].steps, 'scqa');
+</script>
+</body>
+</html>
